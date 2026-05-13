@@ -1,0 +1,14 @@
+title: ""
+series: ""
+episode_id: ""
+audience: ""
+duration_target: ""
+voice:
+  provider: edge-tts
+  voice: zh-CN-YunxiNeural
+  rate: "+12%"
+  note: "如果视频不需要语音，必须显式写 voice: none 或在 notes 中说明原因。"
+outputs:
+  render: renders/<series-id>/<episode-id>/<中文标题>-<episode-id>.mp4
+sources: []
+notes: ""

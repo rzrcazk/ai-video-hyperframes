@@ -1,0 +1,25 @@
+# Python
+.venv-kokoro/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.vscode/
+.claude/
+*.swp
+*.swo
+
+# HyperFrames
+node_modules/
+npm-debug.log*
+
+# 交付物（不需要版本控制）
+dist/
+
+# 其他
+*.log
