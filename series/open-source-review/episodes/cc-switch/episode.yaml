@@ -1,0 +1,30 @@
+title: "cc-switch：把多 AI 编程工具配置收进一个桌面 App"
+series: "open-source-review"
+episode_id: "cc-switch"
+audience: "小红书上的 AI 开发工具用户、独立开发者和技术学习者"
+duration_seconds: 91.464
+status: "draft"
+voice:
+  provider: "edge-tts"
+  voice: "zh-CN-XiaoxiaoNeural"
+  label: "晓云-edge-tts"
+  rate: "natural"
+video:
+  platform: "小红书"
+  width: 1080
+  height: 1920
+  mode: "真实截图 + GitHub 证据 + Provider/MCP/Skills 结构图 + 风险清单"
+facts_checked_at: "2026-05-15 10:00 Asia/Shanghai"
+sources:
+  - "https://github.com/farion1231/cc-switch"
+  - "https://github.com/farion1231/cc-switch/blob/main/README.md"
+  - "https://github.com/farion1231/cc-switch/releases/tag/v3.14.1"
+  - "https://ccswitch.io"
+outputs:
+  script: "dist/open-source-review/cc-switch/口播稿.md"
+  audio: "dist/open-source-review/cc-switch/音频/cc-switch-晓云-edge-tts-3.mp3"
+  preview: "dist/open-source-review/cc-switch/预览.html"
+  render: "dist/open-source-review/cc-switch/视频/cc-switch-晓云-edge-tts-9.mp4"
+  silent_render: "dist/open-source-review/cc-switch/视频/cc-switch-晓云-edge-tts-9-无声音.mp4"
+  xiaohongshu_copy: "dist/open-source-review/cc-switch/小红书发布文案.md"
+notes: "GitHub stars、release、issues 为易变事实；发布前建议再次确认。音频为自然语速，未变速、未拉伸、未补静音。"

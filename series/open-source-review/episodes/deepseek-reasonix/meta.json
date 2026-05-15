@@ -1,0 +1,11 @@
+{
+  "title": "DeepSeek-Reasonix：把 DeepSeek 编程 Agent 做成低成本长会话",
+  "episodeId": "deepseek-reasonix",
+  "series": "open-source-review",
+  "width": 1080,
+  "height": 1920,
+  "durationSeconds": 90,
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "audioLabel": "晓云-edge-tts",
+  "factsCheckedAt": "2026-05-14"
+}

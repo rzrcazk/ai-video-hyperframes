@@ -1,0 +1,15 @@
+title: "Codex++ 深层解读：不仅仅是一个补丁"
+series: "open-source-review"
+episode_id: "codex-plus-plus"
+audience: "AI 开发者, 效率工具爱好者, Codex 用户"
+duration_target: "85s"
+voice:
+  provider: edge-tts
+  voice: zh-CN-YunxiNeural
+  rate: "0%"
+  note: "语速正常。字数约 400-450 字，预计时长 80-90 秒。"
+outputs:
+  render: dist/open-source-review/codex-plus-plus/视频/Codex-Plus-Plus-云希-深度解读-1.mp4
+sources:
+  - https://github.com/b-nnett/codex-plusplus
+notes: "覆盖 Tweak Store、Native Window Bridge、API 增强和会话管理等深层价值点。"

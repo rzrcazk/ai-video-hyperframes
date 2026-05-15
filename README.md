@@ -23,8 +23,8 @@ ai-video-hyperframes/
 │   └── math-3min/圆柱的体积/
 │       ├── 口播稿.md
 │       ├── 预览.html
-│       ├── 音频/              # 晓云-edge-tts.mp3 等
-│       └── 视频/              # 晓云-edge-tts.mp4 等
+│       ├── 音频/              # 圆柱的体积-晓云-edge-tts-1.mp3 等
+│       └── 视频/              # 圆柱的体积-晓云-edge-tts-1.mp4 等
 │
 ├── templates/                 # 模板
 └── shared/                    # 共享资源
@@ -43,7 +43,7 @@ npx hyperframes@0.6.2 inspect series/math-3min/圆柱的体积/
 
 # 渲染
 npx hyperframes@0.6.2 render series/math-3min/圆柱的体积/ \
-  -o dist/math-3min/圆柱的体积/视频/晓云-edge-tts.mp4
+  -o dist/math-3min/圆柱的体积/视频/圆柱的体积-晓云-edge-tts-1.mp4
 ```
 
 ## 音频生成
@@ -58,8 +58,8 @@ npx hyperframes@0.6.2 render series/math-3min/圆柱的体积/ \
 
 | 类型 | 命名规则 | 示例 |
 |------|---------|------|
-| 音频 | `<音色>-<方式>.mp3` | `晓云-edge-tts.mp3` |
-| 视频 | `<音色>-<方式>.mp4` | `晓云-edge-tts.mp4` |
-| 无声视频 | `<音色>-<方式>-无声音.mp4` | `晓云-edge-tts-无声音.mp4` |
+| 音频 | `<项目前缀>-<音色>-<方式>-<版本号>.mp3` | `DeepSeek-Reasonix-晓云-edge-tts-1.mp3` |
+| 视频 | `<项目前缀>-<音色>-<方式>-<版本号>.mp4` | `DeepSeek-Reasonix-晓云-edge-tts-1.mp4` |
+| 无声视频 | `<项目前缀>-<音色>-<方式>-<版本号>-无声音.mp4` | `DeepSeek-Reasonix-晓云-edge-tts-1-无声音.mp4` |
 | 口播稿 | `口播稿.md` | - |
 | 预览页 | `预览.html` | - |

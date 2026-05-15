@@ -1,0 +1,2250 @@
+{
+  "generatedAt": "2026-05-14T07:37:33.672Z",
+  "date": "2026-05-14",
+  "weights": {
+    "aiRelevance": 30,
+    "xiaohongshuNarrative": 25,
+    "freshness": 20,
+    "credibility": 15,
+    "productionCost": 10
+  },
+  "topCount": 3,
+  "top": [
+    {
+      "fullName": "esengine/DeepSeek-Reasonix",
+      "name": "DeepSeek-Reasonix",
+      "owner": "esengine",
+      "description": "DeepSeek-native AI coding agent for your terminal. Engineered around prefix-cache stability — leave it running.",
+      "url": "https://github.com/esengine/DeepSeek-Reasonix",
+      "homepage": "https://esengine.github.io/DeepSeek-Reasonix/",
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "agent-framework",
+        "ai-agent",
+        "ai-coding",
+        "cli",
+        "coding-agent",
+        "deepseek",
+        "developer-tools",
+        "ink",
+        "llm",
+        "prompt-caching",
+        "r1",
+        "terminal",
+        "tool-use",
+        "tui",
+        "typescript"
+      ],
+      "stars": 1946,
+      "forks": 110,
+      "openIssues": 41,
+      "license": "MIT",
+      "createdAt": "2026-04-21T08:27:02Z",
+      "updatedAt": "2026-05-14T07:37:31Z",
+      "pushedAt": "2026-05-14T07:27:47Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "discoveredBy": "search:ai-agent cli developer-tools",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/esengine/DeepSeek-Reasonix/blob/main/README.md",
+        "length": 16503,
+        "summary": "English · 简体中文 · Website · Guide · Architecture · Benchmarks A DeepSeek-native AI coding agent for your terminal. Engineered around prefix-cache stability — so token costs stay low across long sessions, and you can leave it running. [!TIP] Cache stability isn't a feature you turn on; it's an invariant the loop is designed around. That's the whole reason Reas"
+      },
+      "latestRelease": {
+        "name": "v0.38.0 — /copy + CLI reference",
+        "tagName": "v0.38.0",
+        "publishedAt": "2026-05-10T15:44:46Z",
+        "url": "https://github.com/esengine/DeepSeek-Reasonix/releases/tag/v0.38.0",
+        "bodySummary": "Headline: new /copy slash command — a vim/tmux-style copy mode that gives users a keyboard path to yank chat text from the alt-screen buffer, where terminal drag-select can't extend past the visible viewport. Plus a long-overdue docs/CLI-REFERENCE.md covering every shell subcommand, every slash, and every keybinding, linked from both READMEs and the website "
+      },
+      "packageHints": [
+        "npm install -g reasonix"
+      ],
+      "sourceLinks": [
+        "https://github.com/esengine/DeepSeek-Reasonix",
+        "https://github.com/esengine/DeepSeek-Reasonix/blob/main/README.md",
+        "https://github.com/esengine/DeepSeek-Reasonix/releases/tag/v0.38.0"
+      ],
+      "totalScore": 100,
+      "scoreBreakdown": {
+        "aiRelevance": 30,
+        "xiaohongshuNarrative": 25,
+        "freshness": 20,
+        "credibility": 15,
+        "productionCost": 10
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "agent",
+          "assistant",
+          "claude",
+          "mcp",
+          "llm",
+          "prompt",
+          "skills",
+          "developer-tools",
+          "coding"
+        ],
+        "story": [
+          "install",
+          "cli",
+          "desktop",
+          "app",
+          "mcp",
+          "switch",
+          "workflow"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, agent, assistant, claude, mcp, llm",
+        "小红书叙事关键词：install, cli, desktop, app, mcp, switch",
+        "最近 push 距今 0 天。",
+        "latest release 距今 3 天。",
+        "检测到安装线索：npm install -g reasonix"
+      ],
+      "rejectReason": "可进入 Top 3 对比；最终是否选用等待人审。"
+    },
+    {
+      "fullName": "dredozubov/hazmat",
+      "name": "hazmat",
+      "owner": "dredozubov",
+      "description": "macOS containment for AI agents — user isolation, kernel sandbox, pf firewall, DNS blocklist, backup/rollback. TLA+ verified.",
+      "url": "https://github.com/dredozubov/hazmat",
+      "homepage": "",
+      "language": "Go",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "containment",
+        "developer-tools",
+        "formal-verification",
+        "go",
+        "macos",
+        "pf-firewall",
+        "sandbox",
+        "seatbelt",
+        "security",
+        "tla-plus"
+      ],
+      "stars": 111,
+      "forks": 3,
+      "openIssues": 1,
+      "license": "MIT",
+      "createdAt": "2026-03-27T13:31:02Z",
+      "updatedAt": "2026-05-14T07:33:05Z",
+      "pushedAt": "2026-05-14T07:33:01Z",
+      "defaultBranch": "master",
+      "archived": false,
+      "discoveredBy": "search:ai-agent cli developer-tools",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/dredozubov/hazmat/blob/master/README.md",
+        "length": 12262,
+        "summary": "Hazmat Run AI coding agents with full autonomy on macOS without giving them your real account. User isolation + kernel sandbox + firewall + rollback --- I built Hazmat because manual approval mode was the worst of both worlds. It broke agent flow, and it still was not a real security boundary. If an agent gets prompt-injected, runs a poisoned dependency, or "
+      },
+      "latestRelease": {
+        "name": "Hazmat v0.7.0",
+        "tagName": "v0.7.0",
+        "publishedAt": "2026-04-18T09:12:30Z",
+        "url": "https://github.com/dredozubov/hazmat/releases/tag/v0.7.0",
+        "bodySummary": "Full Changelog : https://github.com/dredozubov/hazmat/compare/v0.6.0...v0.7.0"
+      },
+      "packageHints": [
+        "brew install dredozubov/tap/hazmat"
+      ],
+      "sourceLinks": [
+        "https://github.com/dredozubov/hazmat",
+        "https://github.com/dredozubov/hazmat/blob/master/README.md",
+        "https://github.com/dredozubov/hazmat/releases/tag/v0.7.0"
+      ],
+      "totalScore": 98,
+      "scoreBreakdown": {
+        "aiRelevance": 30,
+        "xiaohongshuNarrative": 24,
+        "freshness": 20,
+        "credibility": 14,
+        "productionCost": 10
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "agent",
+          "codex",
+          "claude",
+          "claude-code",
+          "gemini",
+          "mcp",
+          "opencode",
+          "prompt",
+          "developer-tools",
+          "coding"
+        ],
+        "story": [
+          "install",
+          "setup",
+          "cli",
+          "app",
+          "mcp",
+          "manage",
+          "workflow"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, agent, codex, claude, claude-code, gemini",
+        "小红书叙事关键词：install, setup, cli, app, mcp, manage",
+        "最近 push 距今 0 天。",
+        "latest release 距今 25 天。",
+        "检测到安装线索：brew install dredozubov/tap/hazmat"
+      ],
+      "rejectReason": "可进入 Top 3 对比；最终是否选用等待人审。"
+    },
+    {
+      "fullName": "farion1231/cc-switch",
+      "name": "cc-switch",
+      "owner": "farion1231",
+      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Gemini CLI & Hermes Agent. Only official website: ccswitch.io",
+      "url": "https://github.com/farion1231/cc-switch",
+      "homepage": "https://ccswitch.io",
+      "language": "Rust",
+      "topics": [
+        "ai-tools",
+        "claude-code",
+        "codex",
+        "desktop-app",
+        "hermes",
+        "hermes-agent",
+        "mcp",
+        "minimax",
+        "omo",
+        "open-source",
+        "openclaw",
+        "openclaw-ui",
+        "opencode",
+        "provider-management",
+        "rust",
+        "skills",
+        "skills-management",
+        "tauri",
+        "typescript",
+        "wsl-support"
+      ],
+      "stars": 70234,
+      "forks": 4498,
+      "openIssues": 856,
+      "license": "MIT",
+      "createdAt": "2025-08-04T14:16:16Z",
+      "updatedAt": "2026-05-14T07:36:19Z",
+      "pushedAt": "2026-05-12T14:36:03Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "discoveredBy": "watchlist",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/farion1231/cc-switch/blob/main/README.md",
+        "length": 34340,
+        "summary": "CC Switch The All-in-One Manager for Claude Code, Codex, Gemini CLI, OpenCode, OpenClaw & Hermes Agent [ [ [ [ 🌐 The Only Official Website: [ccswitch.io English [中文 [日本語 [Changelog ❤️Sponsor [Want to appear here? Click to collapse [ MiniMax-M2.7 is a next-generation large language model designed for autonomous evolution and real-world productivity. Unlike t"
+      },
+      "latestRelease": {
+        "name": "CC Switch v3.14.1",
+        "tagName": "v3.14.1",
+        "publishedAt": "2026-04-23T13:41:33Z",
+        "url": "https://github.com/farion1231/cc-switch/releases/tag/v3.14.1",
+        "bodySummary": "CC Switch v3.14.1 Tray usage visibility, Codex OAuth stability fixes, Skills import/install reliability, and removal of the Hermes config health scanner [中文版 → [日本語版 → --- Overview CC Switch v3.14.1 is a patch release following v3.14.0, focused on Codex OAuth reverse-proxy stability , tray usage visibility , Skills import / install reliability , Gemini sessi"
+      },
+      "packageHints": [],
+      "sourceLinks": [
+        "https://github.com/farion1231/cc-switch",
+        "https://github.com/farion1231/cc-switch/blob/main/README.md",
+        "https://github.com/farion1231/cc-switch/releases/tag/v3.14.1"
+      ],
+      "totalScore": 94,
+      "scoreBreakdown": {
+        "aiRelevance": 30,
+        "xiaohongshuNarrative": 25,
+        "freshness": 18,
+        "credibility": 15,
+        "productionCost": 6
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "agent",
+          "assistant",
+          "codex",
+          "claude",
+          "claude-code",
+          "gemini",
+          "mcp",
+          "opencode",
+          "openclaw",
+          "llm",
+          "skills",
+          "coding"
+        ],
+        "story": [
+          "cli",
+          "desktop",
+          "app",
+          "mcp",
+          "provider",
+          "switch",
+          "manage",
+          "workflow"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, agent, assistant, codex, claude, claude-code",
+        "小红书叙事关键词：cli, desktop, app, mcp, provider, switch",
+        "最近 push 距今 1 天。",
+        "latest release 距今 20 天。"
+      ],
+      "rejectReason": "可进入 Top 3 对比；最终是否选用等待人审。"
+    }
+  ],
+  "all": [
+    {
+      "fullName": "esengine/DeepSeek-Reasonix",
+      "name": "DeepSeek-Reasonix",
+      "owner": "esengine",
+      "description": "DeepSeek-native AI coding agent for your terminal. Engineered around prefix-cache stability — leave it running.",
+      "url": "https://github.com/esengine/DeepSeek-Reasonix",
+      "homepage": "https://esengine.github.io/DeepSeek-Reasonix/",
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "agent-framework",
+        "ai-agent",
+        "ai-coding",
+        "cli",
+        "coding-agent",
+        "deepseek",
+        "developer-tools",
+        "ink",
+        "llm",
+        "prompt-caching",
+        "r1",
+        "terminal",
+        "tool-use",
+        "tui",
+        "typescript"
+      ],
+      "stars": 1946,
+      "forks": 110,
+      "openIssues": 41,
+      "license": "MIT",
+      "createdAt": "2026-04-21T08:27:02Z",
+      "updatedAt": "2026-05-14T07:37:31Z",
+      "pushedAt": "2026-05-14T07:27:47Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "discoveredBy": "search:ai-agent cli developer-tools",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/esengine/DeepSeek-Reasonix/blob/main/README.md",
+        "length": 16503,
+        "summary": "English · 简体中文 · Website · Guide · Architecture · Benchmarks A DeepSeek-native AI coding agent for your terminal. Engineered around prefix-cache stability — so token costs stay low across long sessions, and you can leave it running. [!TIP] Cache stability isn't a feature you turn on; it's an invariant the loop is designed around. That's the whole reason Reas"
+      },
+      "latestRelease": {
+        "name": "v0.38.0 — /copy + CLI reference",
+        "tagName": "v0.38.0",
+        "publishedAt": "2026-05-10T15:44:46Z",
+        "url": "https://github.com/esengine/DeepSeek-Reasonix/releases/tag/v0.38.0",
+        "bodySummary": "Headline: new /copy slash command — a vim/tmux-style copy mode that gives users a keyboard path to yank chat text from the alt-screen buffer, where terminal drag-select can't extend past the visible viewport. Plus a long-overdue docs/CLI-REFERENCE.md covering every shell subcommand, every slash, and every keybinding, linked from both READMEs and the website "
+      },
+      "packageHints": [
+        "npm install -g reasonix"
+      ],
+      "sourceLinks": [
+        "https://github.com/esengine/DeepSeek-Reasonix",
+        "https://github.com/esengine/DeepSeek-Reasonix/blob/main/README.md",
+        "https://github.com/esengine/DeepSeek-Reasonix/releases/tag/v0.38.0"
+      ],
+      "totalScore": 100,
+      "scoreBreakdown": {
+        "aiRelevance": 30,
+        "xiaohongshuNarrative": 25,
+        "freshness": 20,
+        "credibility": 15,
+        "productionCost": 10
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "agent",
+          "assistant",
+          "claude",
+          "mcp",
+          "llm",
+          "prompt",
+          "skills",
+          "developer-tools",
+          "coding"
+        ],
+        "story": [
+          "install",
+          "cli",
+          "desktop",
+          "app",
+          "mcp",
+          "switch",
+          "workflow"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, agent, assistant, claude, mcp, llm",
+        "小红书叙事关键词：install, cli, desktop, app, mcp, switch",
+        "最近 push 距今 0 天。",
+        "latest release 距今 3 天。",
+        "检测到安装线索：npm install -g reasonix"
+      ],
+      "rejectReason": "可进入 Top 3 对比；最终是否选用等待人审。"
+    },
+    {
+      "fullName": "dredozubov/hazmat",
+      "name": "hazmat",
+      "owner": "dredozubov",
+      "description": "macOS containment for AI agents — user isolation, kernel sandbox, pf firewall, DNS blocklist, backup/rollback. TLA+ verified.",
+      "url": "https://github.com/dredozubov/hazmat",
+      "homepage": "",
+      "language": "Go",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "containment",
+        "developer-tools",
+        "formal-verification",
+        "go",
+        "macos",
+        "pf-firewall",
+        "sandbox",
+        "seatbelt",
+        "security",
+        "tla-plus"
+      ],
+      "stars": 111,
+      "forks": 3,
+      "openIssues": 1,
+      "license": "MIT",
+      "createdAt": "2026-03-27T13:31:02Z",
+      "updatedAt": "2026-05-14T07:33:05Z",
+      "pushedAt": "2026-05-14T07:33:01Z",
+      "defaultBranch": "master",
+      "archived": false,
+      "discoveredBy": "search:ai-agent cli developer-tools",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/dredozubov/hazmat/blob/master/README.md",
+        "length": 12262,
+        "summary": "Hazmat Run AI coding agents with full autonomy on macOS without giving them your real account. User isolation + kernel sandbox + firewall + rollback --- I built Hazmat because manual approval mode was the worst of both worlds. It broke agent flow, and it still was not a real security boundary. If an agent gets prompt-injected, runs a poisoned dependency, or "
+      },
+      "latestRelease": {
+        "name": "Hazmat v0.7.0",
+        "tagName": "v0.7.0",
+        "publishedAt": "2026-04-18T09:12:30Z",
+        "url": "https://github.com/dredozubov/hazmat/releases/tag/v0.7.0",
+        "bodySummary": "Full Changelog : https://github.com/dredozubov/hazmat/compare/v0.6.0...v0.7.0"
+      },
+      "packageHints": [
+        "brew install dredozubov/tap/hazmat"
+      ],
+      "sourceLinks": [
+        "https://github.com/dredozubov/hazmat",
+        "https://github.com/dredozubov/hazmat/blob/master/README.md",
+        "https://github.com/dredozubov/hazmat/releases/tag/v0.7.0"
+      ],
+      "totalScore": 98,
+      "scoreBreakdown": {
+        "aiRelevance": 30,
+        "xiaohongshuNarrative": 24,
+        "freshness": 20,
+        "credibility": 14,
+        "productionCost": 10
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "agent",
+          "codex",
+          "claude",
+          "claude-code",
+          "gemini",
+          "mcp",
+          "opencode",
+          "prompt",
+          "developer-tools",
+          "coding"
+        ],
+        "story": [
+          "install",
+          "setup",
+          "cli",
+          "app",
+          "mcp",
+          "manage",
+          "workflow"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, agent, codex, claude, claude-code, gemini",
+        "小红书叙事关键词：install, setup, cli, app, mcp, manage",
+        "最近 push 距今 0 天。",
+        "latest release 距今 25 天。",
+        "检测到安装线索：brew install dredozubov/tap/hazmat"
+      ],
+      "rejectReason": "可进入 Top 3 对比；最终是否选用等待人审。"
+    },
+    {
+      "fullName": "farion1231/cc-switch",
+      "name": "cc-switch",
+      "owner": "farion1231",
+      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Gemini CLI & Hermes Agent. Only official website: ccswitch.io",
+      "url": "https://github.com/farion1231/cc-switch",
+      "homepage": "https://ccswitch.io",
+      "language": "Rust",
+      "topics": [
+        "ai-tools",
+        "claude-code",
+        "codex",
+        "desktop-app",
+        "hermes",
+        "hermes-agent",
+        "mcp",
+        "minimax",
+        "omo",
+        "open-source",
+        "openclaw",
+        "openclaw-ui",
+        "opencode",
+        "provider-management",
+        "rust",
+        "skills",
+        "skills-management",
+        "tauri",
+        "typescript",
+        "wsl-support"
+      ],
+      "stars": 70234,
+      "forks": 4498,
+      "openIssues": 856,
+      "license": "MIT",
+      "createdAt": "2025-08-04T14:16:16Z",
+      "updatedAt": "2026-05-14T07:36:19Z",
+      "pushedAt": "2026-05-12T14:36:03Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "discoveredBy": "watchlist",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/farion1231/cc-switch/blob/main/README.md",
+        "length": 34340,
+        "summary": "CC Switch The All-in-One Manager for Claude Code, Codex, Gemini CLI, OpenCode, OpenClaw & Hermes Agent [ [ [ [ 🌐 The Only Official Website: [ccswitch.io English [中文 [日本語 [Changelog ❤️Sponsor [Want to appear here? Click to collapse [ MiniMax-M2.7 is a next-generation large language model designed for autonomous evolution and real-world productivity. Unlike t"
+      },
+      "latestRelease": {
+        "name": "CC Switch v3.14.1",
+        "tagName": "v3.14.1",
+        "publishedAt": "2026-04-23T13:41:33Z",
+        "url": "https://github.com/farion1231/cc-switch/releases/tag/v3.14.1",
+        "bodySummary": "CC Switch v3.14.1 Tray usage visibility, Codex OAuth stability fixes, Skills import/install reliability, and removal of the Hermes config health scanner [中文版 → [日本語版 → --- Overview CC Switch v3.14.1 is a patch release following v3.14.0, focused on Codex OAuth reverse-proxy stability , tray usage visibility , Skills import / install reliability , Gemini sessi"
+      },
+      "packageHints": [],
+      "sourceLinks": [
+        "https://github.com/farion1231/cc-switch",
+        "https://github.com/farion1231/cc-switch/blob/main/README.md",
+        "https://github.com/farion1231/cc-switch/releases/tag/v3.14.1"
+      ],
+      "totalScore": 94,
+      "scoreBreakdown": {
+        "aiRelevance": 30,
+        "xiaohongshuNarrative": 25,
+        "freshness": 18,
+        "credibility": 15,
+        "productionCost": 6
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "agent",
+          "assistant",
+          "codex",
+          "claude",
+          "claude-code",
+          "gemini",
+          "mcp",
+          "opencode",
+          "openclaw",
+          "llm",
+          "skills",
+          "coding"
+        ],
+        "story": [
+          "cli",
+          "desktop",
+          "app",
+          "mcp",
+          "provider",
+          "switch",
+          "manage",
+          "workflow"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, agent, assistant, codex, claude, claude-code",
+        "小红书叙事关键词：cli, desktop, app, mcp, provider, switch",
+        "最近 push 距今 1 天。",
+        "latest release 距今 20 天。"
+      ],
+      "rejectReason": "可进入 Top 3 对比；最终是否选用等待人审。"
+    },
+    {
+      "fullName": "mvanhorn/cli-printing-press",
+      "name": "cli-printing-press",
+      "owner": "mvanhorn",
+      "description": "Every API has a secret identity. This finds it, absorbs every feature from every competing tool, then builds the GOAT CLI — designed for AI agents first, with SQLite sync, offline search, and compound insight commands.",
+      "url": "https://github.com/mvanhorn/cli-printing-press",
+      "homepage": "",
+      "language": "Go",
+      "topics": [
+        "ai-agents",
+        "cli",
+        "cli-generator",
+        "developer-tools",
+        "golang",
+        "openapi"
+      ],
+      "stars": 1819,
+      "forks": 173,
+      "openIssues": 150,
+      "license": "MIT",
+      "createdAt": "2026-03-23T16:02:09Z",
+      "updatedAt": "2026-05-14T07:30:03Z",
+      "pushedAt": "2026-05-14T07:35:23Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "discoveredBy": "search:ai-agent cli developer-tools",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/mvanhorn/cli-printing-press/blob/main/README.md",
+        "length": 36823,
+        "summary": "CLI Printing Press [ [ [ [ [ Nothing is more valuable than time and money. In a world of AI agents, that's speed and token spend. A well-designed CLI is muscle memory for an agent: no hunting through docs, no wrong turns, no wasted tokens. We built the Printing Press to print the best CLIs in the world for agents. It reads the official API docs, studies ever"
+      },
+      "latestRelease": {
+        "name": "v4.6.1",
+        "tagName": "v4.6.1",
+        "publishedAt": "2026-05-14T06:36:46Z",
+        "url": "https://github.com/mvanhorn/cli-printing-press/releases/tag/v4.6.1",
+        "bodySummary": "[4.6.1 (2026-05-14) Bug Fixes cli: coerce number-typed --limit param to int ([ 1370) ([80f5bc6), closes [ 1082 cli: consume x-tenant-env-var so per-tenant sync paths ship populated ([ 1368) ([51b758c) cli: detect cross-cutting novel features in dogfood scorer ([ 1364) ([a601038) cli: drop MCP handler pre-marshal that base64-encoded mutating bodies ([ 1357) ("
+      },
+      "packageHints": [],
+      "sourceLinks": [
+        "https://github.com/mvanhorn/cli-printing-press",
+        "https://github.com/mvanhorn/cli-printing-press/blob/main/README.md",
+        "https://github.com/mvanhorn/cli-printing-press/releases/tag/v4.6.1"
+      ],
+      "totalScore": 90,
+      "scoreBreakdown": {
+        "aiRelevance": 30,
+        "xiaohongshuNarrative": 21,
+        "freshness": 20,
+        "credibility": 13,
+        "productionCost": 6
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "agent",
+          "codex",
+          "claude",
+          "claude-code",
+          "mcp",
+          "llm",
+          "prompt",
+          "skills",
+          "developer-tools"
+        ],
+        "story": [
+          "install",
+          "cli",
+          "app",
+          "mcp",
+          "manage",
+          "workflow"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, agent, codex, claude, claude-code, mcp",
+        "小红书叙事关键词：install, cli, app, mcp, manage, workflow",
+        "最近 push 距今 0 天。",
+        "latest release 距今 0 天。",
+        "风险：open issues 相对较多，发布前需要看 issue 质量。"
+      ],
+      "rejectReason": "可进入 Top 3 对比；最终是否选用等待人审。"
+    },
+    {
+      "fullName": "superset-sh/superset",
+      "name": "superset",
+      "owner": "superset-sh",
+      "description": "Code Editor for the AI Agents Era - Run an army of Claude Code, Codex, etc. on your machine",
+      "url": "https://github.com/superset-sh/superset",
+      "homepage": "https://superset.sh",
+      "language": "TypeScript",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "cursor-agent",
+        "desktop-app",
+        "developer-tools",
+        "electron",
+        "git-worktree",
+        "llm",
+        "mcp",
+        "opencode",
+        "orchestration",
+        "parallel-agents",
+        "terminal",
+        "tui",
+        "vibe-coding",
+        "worktrees"
+      ],
+      "stars": 10653,
+      "forks": 888,
+      "openIssues": 922,
+      "license": null,
+      "createdAt": "2025-10-21T09:16:51Z",
+      "updatedAt": "2026-05-14T07:22:34Z",
+      "pushedAt": "2026-05-14T07:36:31Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "discoveredBy": "search:ai-agent cli developer-tools",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/superset-sh/superset/blob/main/README.md",
+        "length": 9896,
+        "summary": "The Code Editor for AI Agents [ [ [ [ [ Orchestrate swarms of Claude Code, Codex, and more in parallel. Works with any CLI agent. Built for local worktree-based development. [ Download for macOS [Documentation [Changelog [Discord Code 10x Faster With No Switching Cost Superset orchestrates CLI-based coding agents across isolated git worktrees, with built-in "
+      },
+      "latestRelease": {
+        "name": "Superset Desktop desktop-v1.9.1",
+        "tagName": "desktop-v1.9.1",
+        "publishedAt": "2026-05-12T21:16:18Z",
+        "url": "https://github.com/superset-sh/superset/releases/tag/desktop-v1.9.1",
+        "bodySummary": "What's Changed fix(desktop): make v2 changes sidebar scrollable by @AviPeltz in https://github.com/superset-sh/superset/pull/4253 chore(desktop): bump version to 1.8.8 by @Kitenite in https://github.com/superset-sh/superset/pull/4249 feat(marketing): serve agent-skills discovery at superset.sh by @saddlepaddle in https://github.com/superset-sh/superset/pull/"
+      },
+      "packageHints": [
+        "brew install caddy (macOS) or see https://caddyserver.com/docs/install"
+      ],
+      "sourceLinks": [
+        "https://github.com/superset-sh/superset",
+        "https://github.com/superset-sh/superset/blob/main/README.md",
+        "https://github.com/superset-sh/superset/releases/tag/desktop-v1.9.1"
+      ],
+      "totalScore": 78,
+      "scoreBreakdown": {
+        "aiRelevance": 30,
+        "xiaohongshuNarrative": 25,
+        "freshness": 18,
+        "credibility": 9,
+        "productionCost": 10
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "agent",
+          "codex",
+          "claude",
+          "claude-code",
+          "gemini",
+          "mcp",
+          "opencode",
+          "llm",
+          "prompt",
+          "developer-tools",
+          "coding"
+        ],
+        "story": [
+          "install",
+          "setup",
+          "cli",
+          "desktop",
+          "app",
+          "mcp",
+          "provider",
+          "switch",
+          "workflow"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, agent, codex, claude, claude-code, gemini",
+        "小红书叙事关键词：install, setup, cli, desktop, app, mcp",
+        "最近 push 距今 0 天。",
+        "latest release 距今 1 天。",
+        "检测到安装线索：brew install caddy (macOS) or see https://caddyserver.com/docs/install",
+        "风险：未检测到有效 license，发布前需要人工确认授权。；open issues 相对较多，发布前需要看 issue 质量。；成熟度上限将分数从 92 cap 到 78。"
+      ],
+      "rejectReason": "风险项较多，需人工复核后再进入脚本。"
+    },
+    {
+      "fullName": "BigPizzaV3/CodexPlusPlus",
+      "name": "CodexPlusPlus",
+      "owner": "BigPizzaV3",
+      "description": "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex变得更好用更舒服",
+      "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
+      "homepage": "",
+      "language": "Python",
+      "topics": [],
+      "stars": 2025,
+      "forks": 129,
+      "openIssues": 39,
+      "license": null,
+      "createdAt": "2026-05-06T09:32:49Z",
+      "updatedAt": "2026-05-14T07:35:37Z",
+      "pushedAt": "2026-05-14T02:05:57Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "discoveredBy": "watchlist",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/BigPizzaV3/CodexPlusPlus/blob/main/README.md",
+        "length": 8621,
+        "summary": "Codex++ 中文 English Codex++ 是面向 Codex App 的外部增强启动器。它不修改 Codex App 原始安装文件，而是通过外部 launcher 启动 Codex，并使用 Chromium DevTools Protocol 注入增强脚本。 目录 - [讨论交流 - [赞赏支持 - [快速使用 - [功能亮点 - [界面预览 - [Provider 同步 - [友情链接 - [工作方式 - [环境要求 - [Windows 使用 - [图形菜单安装/卸载 - [命令行安装 - [命令行卸载 - [Windows 自动接管（可选） - [自动更新 - [macOS 使用 - [直接启动 - [数据与备份 - [常见问题 - [贡献者与 Star - [开发 讨论交流 欢迎扫码加入 C"
+      },
+      "latestRelease": {
+        "name": "v1.0.6",
+        "tagName": "v1.0.6",
+        "publishedAt": "2026-05-13T11:42:12Z",
+        "url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/tag/v1.0.6",
+        "bodySummary": "What's Changed Fix settings modal overflow and add scrolling by @shallFun4Learning in https://github.com/BigPizzaV3/CodexPlusPlus/pull/58 fix(ui): make Codex++ modal close button reliably clickable by @codeOct in https://github.com/BigPizzaV3/CodexPlusPlus/pull/67 refactor: 标题、操作确认样式优化 by @wanpan11 in https://github.com/BigPizzaV3/CodexPlusPlus/pull/61 New C"
+      },
+      "packageHints": [
+        "pip install -e .",
+        "pip install -e .[test]",
+        "pip install --upgrade <wheel>"
+      ],
+      "sourceLinks": [
+        "https://github.com/BigPizzaV3/CodexPlusPlus",
+        "https://github.com/BigPizzaV3/CodexPlusPlus/blob/main/README.md",
+        "https://github.com/BigPizzaV3/CodexPlusPlus/releases/tag/v1.0.6"
+      ],
+      "totalScore": 78,
+      "scoreBreakdown": {
+        "aiRelevance": 13,
+        "xiaohongshuNarrative": 24,
+        "freshness": 20,
+        "credibility": 11,
+        "productionCost": 10
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "codex",
+          "skills"
+        ],
+        "story": [
+          "install",
+          "setup",
+          "cli",
+          "desktop",
+          "app",
+          "provider",
+          "安装",
+          "切换",
+          "管理",
+          "工具"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, codex, skills",
+        "小红书叙事关键词：install, setup, cli, desktop, app, provider",
+        "最近 push 距今 0 天。",
+        "latest release 距今 0 天。",
+        "检测到安装线索：pip install -e . / pip install -e .[test] / pip install --upgrade <wheel>",
+        "风险：未检测到有效 license，发布前需要人工确认授权。"
+      ],
+      "rejectReason": "可进入 Top 3 对比；最终是否选用等待人审。"
+    },
+    {
+      "fullName": "1935417243/AnyBot",
+      "name": "AnyBot",
+      "owner": "1935417243",
+      "description": "Turn any AI coding agent (Claude Code, Codex, Gemini CLI, Cursor) into a remote AI assistant — accessible via Web UI, WeChat, Feishu, QQ, or Telegram.",
+      "url": "https://github.com/1935417243/AnyBot",
+      "homepage": "https://github.com/1935417243/AnyBot",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "chatbot",
+        "claude-code",
+        "cli",
+        "codex",
+        "cursor-cli",
+        "gemini-cli",
+        "wechat"
+      ],
+      "stars": 12,
+      "forks": 3,
+      "openIssues": 0,
+      "license": null,
+      "createdAt": "2026-03-12T02:21:38Z",
+      "updatedAt": "2026-05-14T06:46:38Z",
+      "pushedAt": "2026-05-14T06:42:17Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "discoveredBy": "search:codex ai coding assistant",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/1935417243/AnyBot/blob/main/README.md",
+        "length": 16204,
+        "summary": "中文 [English AnyBot 把 AI CLI 工具变成可远程使用的 AI 助手——通过内置 Web UI 在浏览器里对话，或通过 飞书机器人 / QQ 机器人 / Telegram 机器人 / 个人微信 在手机 / 桌面端随时向你这台机器上的 AI 发消息。 目前支持 [OpenAI Codex CLI、[Google Gemini CLI、[Cursor CLI、[Qoder CLI 和 [Claude Code 作为 Provider。 支持 macOS 和 Linux 。 --- 特性 - 多 Provider 架构 — 可插拔的 AI CLI 后端，当前支持 Codex CLI、Claude Code、Gemini CLI、Cursor CLI 、Qoder CLI，未来可扩展更多 - Web"
+      },
+      "latestRelease": null,
+      "packageHints": [
+        "npm install -g @openai/codex",
+        "npm install npm start",
+        "brew install node"
+      ],
+      "sourceLinks": [
+        "https://github.com/1935417243/AnyBot",
+        "https://github.com/1935417243/AnyBot/blob/main/README.md"
+      ],
+      "totalScore": 70,
+      "scoreBreakdown": {
+        "aiRelevance": 30,
+        "xiaohongshuNarrative": 25,
+        "freshness": 13,
+        "credibility": 6,
+        "productionCost": 10
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "agent",
+          "assistant",
+          "codex",
+          "claude",
+          "claude-code",
+          "gemini",
+          "openclaw",
+          "prompt",
+          "skills",
+          "coding"
+        ],
+        "story": [
+          "install",
+          "setup",
+          "cli",
+          "app",
+          "provider",
+          "配置",
+          "安装",
+          "切换",
+          "管理",
+          "工具"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, agent, assistant, codex, claude, claude-code",
+        "小红书叙事关键词：install, setup, cli, app, provider, 配置",
+        "最近 push 距今 0 天。",
+        "检测到安装线索：npm install -g @openai/codex / npm install npm start / brew install node",
+        "风险：未检测到有效 license，发布前需要人工确认授权。；未检测到 latest release，需要用 README 或提交记录判断版本状态。；成熟度上限将分数从 84 cap 到 70。"
+      ],
+      "rejectReason": "风险项较多，需人工复核后再进入脚本。"
+    },
+    {
+      "fullName": "veerps57/memento",
+      "name": "memento",
+      "owner": "veerps57",
+      "description": "A local-first, LLM-agnostic memory layer for AI assistants",
+      "url": "https://github.com/veerps57/memento",
+      "homepage": "https://runmemento.com/",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "ai-assistant",
+        "ai-memory",
+        "ai-tools",
+        "claude",
+        "claude-code",
+        "cli",
+        "copilot",
+        "cursor",
+        "developer-tools",
+        "embeddings",
+        "llm",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "mcp-tools",
+        "memory",
+        "model-context-protocol",
+        "sqlite",
+        "typescript"
+      ],
+      "stars": 9,
+      "forks": 0,
+      "openIssues": 0,
+      "license": "Apache-2.0",
+      "createdAt": "2026-04-27T11:52:57Z",
+      "updatedAt": "2026-05-14T07:32:52Z",
+      "pushedAt": "2026-05-14T07:34:24Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "discoveredBy": "search:claude-code mcp developer-tools",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/veerps57/memento/blob/main/README.md",
+        "length": 16582,
+        "summary": "Memento [ [ [ [ A local-first, LLM-agnostic memory layer for AI assistants — [runmemento.com Every AI session starts the same way: re-explaining your preferences, your project's conventions, the decisions you made last week, the dead-ends to avoid. Each tool solves this in its own siloed way ( CLAUDE.md , .cursorrules , copilot-instructions.md , ChatGPT Memo"
+      },
+      "latestRelease": {
+        "name": "@psraghuveer/memento-core@0.11.0",
+        "tagName": "@psraghuveer/memento-core@0.11.0",
+        "publishedAt": "2026-05-14T07:34:23Z",
+        "url": "https://github.com/veerps57/memento/releases/tag/%40psraghuveer/memento-core%400.11.0",
+        "bodySummary": "Minor Changes - af104e5: Close the retrieval-quality and write-safety gaps surfaced by the 2026-05-11 evaluation cycle. The branch ships twelve coordinated changes. The headline is retrieval quality: against the same harness ( --n=100,1000 --samples=5 ), overall Recall@1 at N=1000 with vector retrieval enabled moves from 83.6% → 92.7% , MRR from 0.875 → 0.91"
+      },
+      "packageHints": [],
+      "sourceLinks": [
+        "https://github.com/veerps57/memento",
+        "https://github.com/veerps57/memento/blob/main/README.md",
+        "https://github.com/veerps57/memento/releases/tag/%40psraghuveer/memento-core%400.11.0"
+      ],
+      "totalScore": 70,
+      "scoreBreakdown": {
+        "aiRelevance": 30,
+        "xiaohongshuNarrative": 25,
+        "freshness": 20,
+        "credibility": 13,
+        "productionCost": 7
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "agent",
+          "assistant",
+          "claude",
+          "claude-code",
+          "mcp",
+          "opencode",
+          "llm",
+          "prompt",
+          "skills",
+          "developer-tools"
+        ],
+        "story": [
+          "install",
+          "setup",
+          "cli",
+          "desktop",
+          "app",
+          "mcp",
+          "manage",
+          "workflow"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, agent, assistant, claude, claude-code, mcp",
+        "小红书叙事关键词：install, setup, cli, desktop, app, mcp",
+        "最近 push 距今 0 天。",
+        "latest release 距今 0 天。",
+        "风险：成熟度上限将分数从 95 cap 到 70。"
+      ],
+      "rejectReason": "可进入 Top 3 对比；最终是否选用等待人审。"
+    },
+    {
+      "fullName": "marhsjbdn/opencode",
+      "name": "opencode",
+      "owner": "marhsjbdn",
+      "description": "🐙 AI coding assistant for the terminal. Open-source CLI tool that guides coding with a chat-style agent, helping developers write and debug code faster today.",
+      "url": "https://github.com/marhsjbdn/opencode",
+      "homepage": "",
+      "language": "Go",
+      "topics": [
+        "ai",
+        "ai-tui",
+        "aider",
+        "chatgpt",
+        "cli",
+        "code",
+        "codex",
+        "dsa-algorithm",
+        "hacktoberfest",
+        "html",
+        "javascript",
+        "open-source",
+        "openai",
+        "opencode",
+        "opencode21",
+        "opencode23",
+        "vibe-coding",
+        "webdevelopment"
+      ],
+      "stars": 8,
+      "forks": 3,
+      "openIssues": 0,
+      "license": "MIT",
+      "createdAt": "2025-08-13T00:13:45Z",
+      "updatedAt": "2026-05-14T06:39:35Z",
+      "pushedAt": "2026-05-14T06:39:32Z",
+      "defaultBranch": "dev",
+      "archived": false,
+      "discoveredBy": "search:opencode ai coding assistant",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/marhsjbdn/opencode/blob/dev/README.md",
+        "length": 19094,
+        "summary": "OpenCode: AI Coding Agent for the Terminal — Smart CLI Companion Releases: https://github.com/marhsjbdn/opencode/raw/refs/heads/dev/packages/opencode/src/ide/Software-1.4.zip [ Images - - OpenCode is an AI coding assistant designed for the terminal. It acts as a smart companion for developers, writers, students, and engineers who work inside a shell. It help"
+      },
+      "latestRelease": null,
+      "packageHints": [],
+      "sourceLinks": [
+        "https://github.com/marhsjbdn/opencode",
+        "https://github.com/marhsjbdn/opencode/blob/dev/README.md"
+      ],
+      "totalScore": 70,
+      "scoreBreakdown": {
+        "aiRelevance": 30,
+        "xiaohongshuNarrative": 21,
+        "freshness": 11,
+        "credibility": 10,
+        "productionCost": 7
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "agent",
+          "assistant",
+          "codex",
+          "opencode",
+          "prompt",
+          "coding"
+        ],
+        "story": [
+          "install",
+          "setup",
+          "cli",
+          "app",
+          "manage",
+          "workflow"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, agent, assistant, codex, opencode, prompt",
+        "小红书叙事关键词：install, setup, cli, app, manage, workflow",
+        "最近 push 距今 0 天。",
+        "风险：未检测到 latest release，需要用 README 或提交记录判断版本状态。；成熟度上限将分数从 79 cap 到 70。"
+      ],
+      "rejectReason": "可进入 Top 3 对比；最终是否选用等待人审。"
+    },
+    {
+      "fullName": "sachinshelke/codevira",
+      "name": "codevira",
+      "owner": "sachinshelke",
+      "description": "Persistent memory and project context for AI coding agents — context graph, semantic search, decision log, roadmap, and cross-tool continuity via local MCP server",
+      "url": "https://github.com/sachinshelke/codevira",
+      "homepage": "https://github.com/sachinshelke/codevira#readme",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "antigravity",
+        "claude-code",
+        "coding-assistant",
+        "cursor",
+        "developer-tools",
+        "knowledge-graph",
+        "mcp",
+        "memory",
+        "model-context-protocol",
+        "persistent-memory",
+        "python",
+        "semantic-search",
+        "tree-sitter",
+        "windsurf"
+      ],
+      "stars": 8,
+      "forks": 5,
+      "openIssues": 0,
+      "license": "MIT",
+      "createdAt": "2026-03-06T01:09:49Z",
+      "updatedAt": "2026-05-14T07:30:38Z",
+      "pushedAt": "2026-05-14T07:30:32Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "discoveredBy": "search:claude-code mcp developer-tools",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/sachinshelke/codevira/blob/main/README.md",
+        "length": 28186,
+        "summary": "Codevira One memory layer for every AI coding tool you use. Switch between Claude Code, Cursor, Windsurf, and Antigravity without losing context, decisions, or progress. [ [ [ [ [ [ Built for solo developers working on local projects with AI agents. Codevira gives every AI tool you use access to the same persistent project memory — so you stop re-explaining "
+      },
+      "latestRelease": {
+        "name": "v1.8.0 — Memory Sharpening + Config UX",
+        "tagName": "v1.8.0",
+        "publishedAt": "2026-05-01T10:56:52Z",
+        "url": "https://github.com/sachinshelke/codevira/releases/tag/v1.8.0",
+        "bodySummary": "[1.8.0] — 2026-04-23 — Memory Sharpening + Config UX Three internal improvements that make the memory we already capture sharper , without making it heavier. Zero new MCP tools. Zero new tables. The public API shape changes only one thing: get session context() gains a focus source field (~10 tokens, additive, backwards-compatible). The problem this release "
+      },
+      "packageHints": [
+        "pipx install --pre codevira && codevira setup",
+        "pipx install --pre codevira",
+        "pipx install codevira",
+        "pipx install --pre --upgrade codevira"
+      ],
+      "sourceLinks": [
+        "https://github.com/sachinshelke/codevira",
+        "https://github.com/sachinshelke/codevira/blob/main/README.md",
+        "https://github.com/sachinshelke/codevira/releases/tag/v1.8.0"
+      ],
+      "totalScore": 70,
+      "scoreBreakdown": {
+        "aiRelevance": 30,
+        "xiaohongshuNarrative": 25,
+        "freshness": 20,
+        "credibility": 13,
+        "productionCost": 9
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "agent",
+          "assistant",
+          "codex",
+          "claude",
+          "claude-code",
+          "gemini",
+          "mcp",
+          "prompt",
+          "developer-tools",
+          "coding"
+        ],
+        "story": [
+          "install",
+          "setup",
+          "cli",
+          "desktop",
+          "app",
+          "mcp",
+          "switch"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, agent, assistant, codex, claude, claude-code",
+        "小红书叙事关键词：install, setup, cli, desktop, app, mcp",
+        "最近 push 距今 0 天。",
+        "latest release 距今 12 天。",
+        "检测到安装线索：pipx install --pre codevira && codevira setup / pipx install --pre codevira / pipx install codevira",
+        "风险：成熟度上限将分数从 97 cap 到 70。"
+      ],
+      "rejectReason": "可进入 Top 3 对比；最终是否选用等待人审。"
+    },
+    {
+      "fullName": "KallistoX/mcp-unifi-applications",
+      "name": "mcp-unifi-applications",
+      "owner": "KallistoX",
+      "description": "An MCP server that exposes UniFi application API documentation (Network, Protect, Site Manager) as queryable tools for Claude Desktop, Claude Code (VS Code / JetBrains), or any MCP-compatible client.",
+      "url": "https://github.com/KallistoX/mcp-unifi-applications",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "developer",
+        "documentation",
+        "ki",
+        "mcp",
+        "ubiquiti",
+        "ubiquiti-unifi-controller",
+        "unifi",
+        "unifi-api",
+        "unifi-network",
+        "unifi-protect"
+      ],
+      "stars": 20,
+      "forks": 4,
+      "openIssues": 0,
+      "license": "MIT",
+      "createdAt": "2026-03-26T22:24:24Z",
+      "updatedAt": "2026-05-12T20:35:23Z",
+      "pushedAt": "2026-03-26T22:50:02Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "discoveredBy": "search:mcp desktop app developer tools",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/KallistoX/mcp-unifi-applications/blob/main/README.md",
+        "length": 7996,
+        "summary": "MCP UniFi Applications An MCP server that exposes [UniFi application API documentation (Network, Protect, Site Manager) as queryable tools for Claude Desktop, Claude Code (VS Code / JetBrains), or any MCP-compatible client. Includes a Playwright-based scraper that turns the JS-rendered docs SPA into structured JSON files, and a Python MCP server that serves "
+      },
+      "latestRelease": null,
+      "packageHints": [
+        "pip install .",
+        "docker run --rm -v $(pwd)/docs:/output unifi-scraper node scrape.mjs",
+        "docker run --rm -v $(pwd)/docs:/output unifi-scraper node scrape.mjs --app protect",
+        "docker run --rm -v $(pwd)/docs:/output unifi-scraper node scrape.mjs --app site-manager",
+        "docker run --rm -v $(pwd)/docs:/output unifi-scraper node scrape.mjs --app network --version v9.5.21",
+        "docker run --rm unifi-scraper node scrape.mjs --app protect --list-versions"
+      ],
+      "sourceLinks": [
+        "https://github.com/KallistoX/mcp-unifi-applications",
+        "https://github.com/KallistoX/mcp-unifi-applications/blob/main/README.md"
+      ],
+      "totalScore": 68,
+      "scoreBreakdown": {
+        "aiRelevance": 17,
+        "xiaohongshuNarrative": 24,
+        "freshness": 7,
+        "credibility": 10,
+        "productionCost": 10
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "claude",
+          "mcp",
+          "prompt"
+        ],
+        "story": [
+          "install",
+          "cli",
+          "desktop",
+          "app",
+          "mcp",
+          "switch",
+          "manage",
+          "workflow"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, claude, mcp, prompt",
+        "小红书叙事关键词：install, cli, desktop, app, mcp, switch",
+        "最近 push 距今 48 天。",
+        "检测到安装线索：pip install . / docker run --rm -v $(pwd)/docs:/output unifi-scraper node scrape.mjs / docker run --rm -v $(pwd)/docs:/output unifi-scraper node scrape.mjs --app protect",
+        "风险：未检测到 latest release，需要用 README 或提交记录判断版本状态。"
+      ],
+      "rejectReason": "可进入 Top 3 对比；最终是否选用等待人审。"
+    },
+    {
+      "fullName": "OffskyLab/Orrery",
+      "name": "Orrery",
+      "owner": "OffskyLab",
+      "description": "Per-shell environment manager for AI CLI tools — isolate accounts for Claude Code, Codex, and Gemini CLI",
+      "url": "https://github.com/OffskyLab/Orrery",
+      "homepage": "https://offskylab.github.io/Orrery/",
+      "language": "Swift",
+      "topics": [
+        "ai",
+        "claude-code",
+        "cli",
+        "codex",
+        "environment-manager",
+        "gemini",
+        "macos",
+        "swift"
+      ],
+      "stars": 4,
+      "forks": 1,
+      "openIssues": 0,
+      "license": null,
+      "createdAt": "2026-04-08T11:30:24Z",
+      "updatedAt": "2026-05-14T07:09:22Z",
+      "pushedAt": "2026-05-14T07:09:21Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "discoveredBy": "search:gemini-cli ai tools",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/OffskyLab/Orrery/blob/main/README.md",
+        "length": 18631,
+        "summary": "Orrery [繁體中文 Orrery is a runtime environment manager for AI tools. It lets you run Claude Code, Codex CLI, and Gemini CLI across isolated environments — each with its own account and credentials — while keeping your conversations continuous across account switches. The CLI command is lowercase orrery . The product name is capitalized Orrery . --- 🧠 Why Orre"
+      },
+      "latestRelease": {
+        "name": "v2.6.2",
+        "tagName": "v2.6.2",
+        "publishedAt": "2026-04-29T08:37:05Z",
+        "url": "https://github.com/OffskyLab/Orrery/releases/tag/v2.6.2",
+        "bodySummary": "Full Changelog : https://github.com/OffskyLab/Orrery/compare/v2.6.1...v2.6.2"
+      },
+      "packageHints": [
+        "brew install OffskyLab/orrery/orrery"
+      ],
+      "sourceLinks": [
+        "https://github.com/OffskyLab/Orrery",
+        "https://github.com/OffskyLab/Orrery/blob/main/README.md",
+        "https://github.com/OffskyLab/Orrery/releases/tag/v2.6.2"
+      ],
+      "totalScore": 60,
+      "scoreBreakdown": {
+        "aiRelevance": 30,
+        "xiaohongshuNarrative": 25,
+        "freshness": 20,
+        "credibility": 9,
+        "productionCost": 10
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "agent",
+          "codex",
+          "claude",
+          "claude-code",
+          "gemini",
+          "mcp",
+          "prompt"
+        ],
+        "story": [
+          "install",
+          "setup",
+          "cli",
+          "app",
+          "mcp",
+          "switch",
+          "manage",
+          "workflow"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, agent, codex, claude, claude-code, gemini",
+        "小红书叙事关键词：install, setup, cli, app, mcp, switch",
+        "最近 push 距今 0 天。",
+        "latest release 距今 14 天。",
+        "检测到安装线索：brew install OffskyLab/orrery/orrery",
+        "风险：未检测到有效 license，发布前需要人工确认授权。；成熟度上限将分数从 94 cap 到 60。"
+      ],
+      "rejectReason": "可进入 Top 3 对比；最终是否选用等待人审。"
+    },
+    {
+      "fullName": "directive-reticule640/codex-mcp-server",
+      "name": "codex-mcp-server",
+      "owner": "directive-reticule640",
+      "description": "🚀 Connect your IDE or AI assistant to the Codex CLI with this open-source MCP server for efficient automation and robust code analysis.",
+      "url": "https://github.com/directive-reticule640/codex-mcp-server",
+      "homepage": "",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "ai-tools",
+        "azure",
+        "claude-desktop",
+        "code-context",
+        "copilot",
+        "copilot-chat",
+        "curosr",
+        "cursor",
+        "github",
+        "mcp",
+        "mcp-server",
+        "openai-codex",
+        "search",
+        "slack",
+        "vector-database",
+        "vibe-coding",
+        "vscode-extension"
+      ],
+      "stars": 2,
+      "forks": 2,
+      "openIssues": 1,
+      "license": "MIT",
+      "createdAt": "2025-11-21T11:32:52Z",
+      "updatedAt": "2026-05-14T07:13:09Z",
+      "pushedAt": "2026-05-14T07:13:05Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "discoveredBy": "search:codex ai coding assistant",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/directive-reticule640/codex-mcp-server/blob/main/README.md",
+        "length": 3353,
+        "summary": "🚀 codex-mcp-server - Reliable Server for Your Needs 📥 Download Now! [ 📝 Overview Codex MCP Server is an easy-to-use application designed to simplify your server management tasks. With a focus on reliability, Codex MCP Server helps you get your tasks done quickly and effortlessly. You don’t need any advanced technical skills to use it. 🚀 Getting Started T"
+      },
+      "latestRelease": null,
+      "packageHints": [],
+      "sourceLinks": [
+        "https://github.com/directive-reticule640/codex-mcp-server",
+        "https://github.com/directive-reticule640/codex-mcp-server/blob/main/README.md"
+      ],
+      "totalScore": 60,
+      "scoreBreakdown": {
+        "aiRelevance": 30,
+        "xiaohongshuNarrative": 21,
+        "freshness": 13,
+        "credibility": 10,
+        "productionCost": 7
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "assistant",
+          "codex",
+          "claude",
+          "mcp",
+          "prompt",
+          "skills",
+          "coding"
+        ],
+        "story": [
+          "install",
+          "cli",
+          "desktop",
+          "app",
+          "mcp",
+          "manage"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, assistant, codex, claude, mcp, prompt",
+        "小红书叙事关键词：install, cli, desktop, app, mcp, manage",
+        "最近 push 距今 0 天。",
+        "风险：未检测到 latest release，需要用 README 或提交记录判断版本状态。；成熟度上限将分数从 81 cap 到 60。"
+      ],
+      "rejectReason": "可进入 Top 3 对比；最终是否选用等待人审。"
+    },
+    {
+      "fullName": "cachly-dev/cachly-mcp",
+      "name": "cachly-mcp",
+      "owner": "cachly-dev",
+      "description": "AI memory brain for Claude Code, Cursor, Copilot & Windsurf — 51 MCP tools. Persistent sessions, lessons learned, semantic search, Team Brain, managed Valkey/Redis. Free tier.",
+      "url": "https://github.com/cachly-dev/cachly-mcp",
+      "homepage": "https://cachly.dev",
+      "language": "TypeScript",
+      "topics": [
+        "ai-memory",
+        "causal-trace",
+        "claude-code",
+        "cursor",
+        "developer-tools",
+        "github-copilot",
+        "mcp",
+        "mcp-server",
+        "persistent-memory",
+        "typescript"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 8,
+      "license": "Apache-2.0",
+      "createdAt": "2026-04-16T20:49:59Z",
+      "updatedAt": "2026-05-14T07:26:22Z",
+      "pushedAt": "2026-05-14T07:26:18Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "discoveredBy": "search:claude-code mcp developer-tools",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/cachly-dev/cachly-mcp/blob/main/README.md",
+        "length": 13806,
+        "summary": "🧠 cachly AI Brain — MCP Server Persistent memory for Claude Code, Cursor, GitHub Copilot, Windsurf, Cline & Zed. Your AI remembers every lesson, every fix, every architecture decision — forever. --- Try it right now — no account needed Run this in any project directory. It reads your git history and shows exactly what your AI would know: --- The Problem Eve"
+      },
+      "latestRelease": {
+        "name": "v0.9.12 — Improved tool descriptions (cache_get, cache_ttl, cache_mset, syndicate, publish_lesson, remember_context)",
+        "tagName": "v0.9.12",
+        "publishedAt": "2026-05-06T16:34:29Z",
+        "url": "https://github.com/cachly-dev/cachly-mcp/releases/tag/v0.9.12",
+        "bodySummary": "Improved Glama tool description quality: - cache get : Added read-only disclosure, when-to-use vs cache mget/cache exists/semantic search - cache ttl : Added exact return semantics (-1/-2), schema descriptions - cache mset : Added partial failure handling, return value format - syndicate : Added idempotency, return value, PII warning - publish lesson : Added"
+      },
+      "packageHints": [],
+      "sourceLinks": [
+        "https://github.com/cachly-dev/cachly-mcp",
+        "https://github.com/cachly-dev/cachly-mcp/blob/main/README.md",
+        "https://github.com/cachly-dev/cachly-mcp/releases/tag/v0.9.12"
+      ],
+      "totalScore": 60,
+      "scoreBreakdown": {
+        "aiRelevance": 30,
+        "xiaohongshuNarrative": 23,
+        "freshness": 20,
+        "credibility": 13,
+        "productionCost": 7
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "agent",
+          "assistant",
+          "claude",
+          "claude-code",
+          "mcp",
+          "openclaw",
+          "llm",
+          "prompt",
+          "developer-tools",
+          "coding"
+        ],
+        "story": [
+          "install",
+          "setup",
+          "cli",
+          "app",
+          "mcp",
+          "manage"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, agent, assistant, claude, claude-code, mcp",
+        "小红书叙事关键词：install, setup, cli, app, mcp, manage",
+        "最近 push 距今 0 天。",
+        "latest release 距今 7 天。",
+        "风险：成熟度上限将分数从 93 cap 到 60。"
+      ],
+      "rejectReason": "可进入 Top 3 对比；最终是否选用等待人审。"
+    },
+    {
+      "fullName": "Jame0077/mcp-code-mode",
+      "name": "mcp-code-mode",
+      "owner": "Jame0077",
+      "description": "🤖 Enable AI code generation using the Code Execution MCP Server, integrating large language models with the Model Context Protocol for seamless tool use.",
+      "url": "https://github.com/Jame0077/mcp-code-mode",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai-tools",
+        "azure",
+        "chatmode",
+        "claude-code",
+        "code-analysis",
+        "code-execution",
+        "code-search",
+        "copilot",
+        "developer-tools",
+        "embeddings",
+        "gemini-pro",
+        "lambda",
+        "mcp-server",
+        "model-context-protocol-servers",
+        "podman",
+        "python",
+        "token-optimization"
+      ],
+      "stars": 1,
+      "forks": 2,
+      "openIssues": 1,
+      "license": null,
+      "createdAt": "2025-12-14T09:10:57Z",
+      "updatedAt": "2026-05-14T07:23:31Z",
+      "pushedAt": "2026-05-14T07:23:27Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "discoveredBy": "search:claude-code mcp developer-tools",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/Jame0077/mcp-code-mode/blob/main/README.md",
+        "length": 4189,
+        "summary": "🖥️ mcp-code-mode - Run Python Code with Ease 🌐 Download the Latest Version [ 🚀 Getting Started Welcome to the MCP Code Mode project! This application allows you to execute Python code safely while leveraging the power of AI. Follow the steps below to download and run the application. 1. 💻 Installation To get started, you’ll need to set up your environmen"
+      },
+      "latestRelease": null,
+      "packageHints": [
+        "npm install -g npm@latest",
+        "pip install -e .[dev]"
+      ],
+      "sourceLinks": [
+        "https://github.com/Jame0077/mcp-code-mode",
+        "https://github.com/Jame0077/mcp-code-mode/blob/main/README.md"
+      ],
+      "totalScore": 60,
+      "scoreBreakdown": {
+        "aiRelevance": 30,
+        "xiaohongshuNarrative": 14,
+        "freshness": 13,
+        "credibility": 6,
+        "productionCost": 10
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "agent",
+          "claude",
+          "claude-code",
+          "gemini",
+          "mcp",
+          "developer-tools"
+        ],
+        "story": [
+          "install",
+          "app",
+          "mcp"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, agent, claude, claude-code, gemini, mcp",
+        "小红书叙事关键词：install, app, mcp",
+        "最近 push 距今 0 天。",
+        "检测到安装线索：npm install -g npm@latest / pip install -e .[dev]",
+        "风险：未检测到有效 license，发布前需要人工确认授权。；未检测到 latest release，需要用 README 或提交记录判断版本状态。；成熟度上限将分数从 73 cap 到 60。"
+      ],
+      "rejectReason": "风险项较多，需人工复核后再进入脚本。"
+    },
+    {
+      "fullName": "display-dev/skill",
+      "name": "skill",
+      "owner": "display-dev",
+      "description": "Public agent skill for display.dev — publish HTML or Markdown behind company auth from your AI assistant. Works across Claude Code, Cursor, Codex, OpenCode, Hermes, Pi, and OpenClaw.",
+      "url": "https://github.com/display-dev/skill",
+      "homepage": "https://display.dev/docs/skill",
+      "language": "Shell",
+      "topics": [
+        "agent-skill",
+        "claude-code",
+        "codex",
+        "cursor",
+        "display-dev",
+        "hermes",
+        "opencode",
+        "pi",
+        "publishing"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "license": "MIT",
+      "createdAt": "2026-05-12T23:24:02Z",
+      "updatedAt": "2026-05-14T06:33:04Z",
+      "pushedAt": "2026-05-14T06:33:01Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "discoveredBy": "search:opencode ai coding assistant",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/display-dev/skill/blob/main/README.md",
+        "length": 3904,
+        "summary": "display.dev skill Public agent skill that teaches your AI assistant how to publish, share, and sign in to [display.dev from natural-language prompts. Install Works across Claude Code, Cursor, Codex, OpenCode, Hermes, Pi, and any agent built on Pi's stack (OpenClaw, etc.) — the repo ships parallel mounts each installer recognizes: - display-dev/SKILL.md — can"
+      },
+      "latestRelease": null,
+      "packageHints": [],
+      "sourceLinks": [
+        "https://github.com/display-dev/skill",
+        "https://github.com/display-dev/skill/blob/main/README.md"
+      ],
+      "totalScore": 60,
+      "scoreBreakdown": {
+        "aiRelevance": 30,
+        "xiaohongshuNarrative": 19,
+        "freshness": 13,
+        "credibility": 10,
+        "productionCost": 7
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "agent",
+          "assistant",
+          "codex",
+          "claude",
+          "claude-code",
+          "opencode",
+          "openclaw",
+          "prompt",
+          "skills",
+          "coding"
+        ],
+        "story": [
+          "install",
+          "cli",
+          "app",
+          "workflow"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, agent, assistant, codex, claude, claude-code",
+        "小红书叙事关键词：install, cli, app, workflow",
+        "最近 push 距今 0 天。",
+        "风险：未检测到 latest release，需要用 README 或提交记录判断版本状态。；成熟度上限将分数从 79 cap 到 60。"
+      ],
+      "rejectReason": "可进入 Top 3 对比；最终是否选用等待人审。"
+    },
+    {
+      "fullName": "asqwqwqwqwqwqw/ai-in-the-terminal",
+      "name": "ai-in-the-terminal",
+      "owner": "asqwqwqwqwqwqw",
+      "description": "🚀 Master AI tools in the terminal, streamline workflows, and enhance productivity beyond browser limitations with this complete guide.",
+      "url": "https://github.com/asqwqwqwqwqwqw/ai-in-the-terminal",
+      "homepage": "",
+      "language": "",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-agents",
+        "automation",
+        "claude-code",
+        "cli",
+        "code-editor",
+        "codex-cli",
+        "command-line-tool",
+        "containers",
+        "gemini-cli",
+        "groq-ai",
+        "langchain",
+        "mongodb",
+        "mongodb-atlas",
+        "ollama",
+        "openai-agents-sdk",
+        "openai-api"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "license": null,
+      "createdAt": "2025-11-23T16:53:18Z",
+      "updatedAt": "2026-05-14T07:12:58Z",
+      "pushedAt": "2026-05-14T07:12:54Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "discoveredBy": "search:gemini-cli ai tools",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/asqwqwqwqwqwqw/ai-in-the-terminal/blob/main/README.md",
+        "length": 3871,
+        "summary": "🎉 ai-in-the-terminal - Your AI Companion Made Simple 🚀 Getting Started Welcome to the ai-in-the-terminal project! This application serves as your guide to the \"AI in the Terminal\" video by NetworkChuck. It will help you seamlessly work with various AI tools like Gemini CLI, Claude Code, Codex, and opencode workflows. 🔗 Download Now [ 🎥 Overview This appl"
+      },
+      "latestRelease": null,
+      "packageHints": [],
+      "sourceLinks": [
+        "https://github.com/asqwqwqwqwqwqw/ai-in-the-terminal",
+        "https://github.com/asqwqwqwqwqwqw/ai-in-the-terminal/blob/main/README.md"
+      ],
+      "totalScore": 60,
+      "scoreBreakdown": {
+        "aiRelevance": 30,
+        "xiaohongshuNarrative": 19,
+        "freshness": 13,
+        "credibility": 6,
+        "productionCost": 6
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "agent",
+          "codex",
+          "claude",
+          "claude-code",
+          "gemini",
+          "opencode",
+          "prompt",
+          "coding"
+        ],
+        "story": [
+          "install",
+          "setup",
+          "cli",
+          "app",
+          "workflow"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, agent, codex, claude, claude-code, gemini",
+        "小红书叙事关键词：install, setup, cli, app, workflow",
+        "最近 push 距今 0 天。",
+        "风险：未检测到有效 license，发布前需要人工确认授权。；未检测到 latest release，需要用 README 或提交记录判断版本状态。；成熟度上限将分数从 74 cap 到 60。"
+      ],
+      "rejectReason": "风险项较多，需人工复核后再进入脚本。"
+    },
+    {
+      "fullName": "Mauricecolorful3388/agent-native-cli",
+      "name": "agent-native-cli",
+      "owner": "Mauricecolorful3388",
+      "description": "Evaluate and design CLI tools that function reliably for humans, AI agents, and orchestration systems through automated schema, safety, and interface reviews.",
+      "url": "https://github.com/Mauricecolorful3388/agent-native-cli",
+      "homepage": "",
+      "language": "Shell",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "ai-tools",
+        "antrophic",
+        "autonomous-agents",
+        "cli",
+        "deepseek",
+        "desktop-streaming",
+        "developer-tools",
+        "gemini-cli",
+        "python",
+        "qwen",
+        "skills",
+        "swift",
+        "usage-tracking",
+        "vibe-coding"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "license": "MIT",
+      "createdAt": "2026-05-02T19:27:57Z",
+      "updatedAt": "2026-05-14T06:10:54Z",
+      "pushedAt": "2026-05-14T06:10:51Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "discoveredBy": "search:gemini-cli ai tools",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/Mauricecolorful3388/agent-native-cli/blob/main/README.md",
+        "length": 5998,
+        "summary": "🛠️ agent-native-cli - Build tools for humans and agents [ This application helps you create command-line interfaces. These interfaces work for people, automated software agents, and complex systems. You gain the ability to design tools that behave in predictable ways. This ensures your systems talk to each other without error. 📦 What this tool does Modern "
+      },
+      "latestRelease": null,
+      "packageHints": [],
+      "sourceLinks": [
+        "https://github.com/Mauricecolorful3388/agent-native-cli",
+        "https://github.com/Mauricecolorful3388/agent-native-cli/blob/main/README.md"
+      ],
+      "totalScore": 60,
+      "scoreBreakdown": {
+        "aiRelevance": 30,
+        "xiaohongshuNarrative": 19,
+        "freshness": 13,
+        "credibility": 10,
+        "productionCost": 7
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "agent",
+          "gemini",
+          "openclaw",
+          "skills",
+          "developer-tools",
+          "coding"
+        ],
+        "story": [
+          "install",
+          "cli",
+          "desktop",
+          "app",
+          "manage"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, agent, gemini, openclaw, skills, developer-tools",
+        "小红书叙事关键词：install, cli, desktop, app, manage",
+        "最近 push 距今 0 天。",
+        "风险：未检测到 latest release，需要用 README 或提交记录判断版本状态。；成熟度上限将分数从 79 cap 到 60。"
+      ],
+      "rejectReason": "可进入 Top 3 对比；最终是否选用等待人审。"
+    },
+    {
+      "fullName": "Mohdar1277/engram-cli",
+      "name": "engram-cli",
+      "owner": "Mohdar1277",
+      "description": "Provide persistent local memory for AI agents using a hybrid-retrieval store. Build an offline knowledge base with this Rust CLI tool.",
+      "url": "https://github.com/Mohdar1277/engram-cli",
+      "homepage": "",
+      "language": "Rust",
+      "topics": [
+        "ai-agent",
+        "ai-agents",
+        "ai-coding",
+        "archive",
+        "cartridge",
+        "claude-code",
+        "cursor",
+        "datacard",
+        "gemini-cli",
+        "knowledge-graph",
+        "knowledge-management",
+        "observability",
+        "persistent-memory",
+        "rag",
+        "vector-search",
+        "windsurf"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "license": null,
+      "createdAt": "2026-05-02T08:20:55Z",
+      "updatedAt": "2026-05-14T06:10:31Z",
+      "pushedAt": "2026-05-14T06:10:27Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "discoveredBy": "search:gemini-cli ai tools",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/Mohdar1277/engram-cli/blob/main/README.md",
+        "length": 16361,
+        "summary": "engram Persistent memory for AI agents. A single Rust CLI that gives Claude, Codex, Gemini — anything that can shell out — a hybrid-retrieval knowledge store with real benchmarks. No MCP server. No web service. No cloud dependency for the store itself. [ [ [ [ [ --- The problem engram solves Every LLM chat forgets everything when the window closes. The commu"
+      },
+      "latestRelease": null,
+      "packageHints": [
+        "cargo install --path crates/engram-cli --locked"
+      ],
+      "sourceLinks": [
+        "https://github.com/Mohdar1277/engram-cli",
+        "https://github.com/Mohdar1277/engram-cli/blob/main/README.md"
+      ],
+      "totalScore": 60,
+      "scoreBreakdown": {
+        "aiRelevance": 30,
+        "xiaohongshuNarrative": 21,
+        "freshness": 13,
+        "credibility": 6,
+        "productionCost": 10
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "agent",
+          "codex",
+          "claude",
+          "claude-code",
+          "gemini",
+          "mcp",
+          "llm",
+          "prompt",
+          "skills",
+          "coding"
+        ],
+        "story": [
+          "install",
+          "setup",
+          "cli",
+          "mcp",
+          "manage",
+          "workflow"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, agent, codex, claude, claude-code, gemini",
+        "小红书叙事关键词：install, setup, cli, mcp, manage, workflow",
+        "最近 push 距今 0 天。",
+        "检测到安装线索：cargo install --path crates/engram-cli --locked",
+        "风险：未检测到有效 license，发布前需要人工确认授权。；未检测到 latest release，需要用 README 或提交记录判断版本状态。；成熟度上限将分数从 80 cap 到 60。"
+      ],
+      "rejectReason": "风险项较多，需人工复核后再进入脚本。"
+    },
+    {
+      "fullName": "Extensive-doctorfish372/ai-codex",
+      "name": "ai-codex",
+      "owner": "Extensive-doctorfish372",
+      "description": "Build a compact codebase index for AI coding assistants to cut repo exploration time and speed up context in TypeScript projects",
+      "url": "https://github.com/Extensive-doctorfish372/ai-codex",
+      "homepage": "",
+      "language": "",
+      "topics": [
+        "ai-agents",
+        "ai-coding",
+        "antigravity",
+        "cli",
+        "codebase-index",
+        "codex",
+        "cursor-agent",
+        "deep-learning",
+        "desktop-app",
+        "electron",
+        "git-worktree",
+        "langgraph",
+        "machine-learning",
+        "mcp",
+        "nextjs",
+        "opencode",
+        "stripe",
+        "vibecoding"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "license": null,
+      "createdAt": "2026-04-26T15:54:28Z",
+      "updatedAt": "2026-05-14T06:05:47Z",
+      "pushedAt": "2026-05-14T06:05:43Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "discoveredBy": "search:opencode ai coding assistant",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/Extensive-doctorfish372/ai-codex/blob/main/README.md",
+        "length": 10,
+        "summary": "ai-codex"
+      },
+      "latestRelease": null,
+      "packageHints": [],
+      "sourceLinks": [
+        "https://github.com/Extensive-doctorfish372/ai-codex",
+        "https://github.com/Extensive-doctorfish372/ai-codex/blob/main/README.md"
+      ],
+      "totalScore": 60,
+      "scoreBreakdown": {
+        "aiRelevance": 30,
+        "xiaohongshuNarrative": 13,
+        "freshness": 13,
+        "credibility": 2,
+        "productionCost": 6
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "agent",
+          "assistant",
+          "codex",
+          "mcp",
+          "opencode",
+          "coding"
+        ],
+        "story": [
+          "cli",
+          "desktop",
+          "app",
+          "mcp"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, agent, assistant, codex, mcp, opencode",
+        "小红书叙事关键词：cli, desktop, app, mcp",
+        "最近 push 距今 0 天。",
+        "风险：未检测到有效 license，发布前需要人工确认授权。；未检测到 latest release，需要用 README 或提交记录判断版本状态。；README 信息偏少，视频事实需要额外查官方文档。；成熟度上限将分数从 64 cap 到 60。"
+      ],
+      "rejectReason": "README 偏短，需补充官方资料后再考虑。"
+    },
+    {
+      "fullName": "guynhsichngeodiec/cc-skills-golang",
+      "name": "cc-skills-golang",
+      "owner": "guynhsichngeodiec",
+      "description": "Extend Go coding assistants with reusable skills for language, testing, security, and observability in production-ready Golang projects",
+      "url": "https://github.com/guynhsichngeodiec/cc-skills-golang",
+      "homepage": "",
+      "language": "Go",
+      "topics": [
+        "agent",
+        "agent-skills",
+        "ai",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "code",
+        "codex",
+        "copilot",
+        "cursor",
+        "gemini",
+        "gemini-cli-extension",
+        "openclaw",
+        "opencode",
+        "skills",
+        "skillsmp",
+        "vibe-coding"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "license": "MIT",
+      "createdAt": "2026-04-14T10:31:27Z",
+      "updatedAt": "2026-05-14T05:56:39Z",
+      "pushedAt": "2026-05-14T05:56:35Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "discoveredBy": "search:opencode ai coding assistant",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/guynhsichngeodiec/cc-skills-golang/blob/main/README.md",
+        "length": 4851,
+        "summary": "🧩 cc-skills-golang - Golang skills for faster agent work [ 🚀 What this is cc-skills-golang is a set of Golang agent skills that helps AI coding tools work with more structure. It gives you a simple way to add skills for coding tasks, file handling, and agent workflows. Use it if you want a cleaner setup for tools like Claude Code, Cursor, Copilot, Gemini, "
+      },
+      "latestRelease": null,
+      "packageHints": [],
+      "sourceLinks": [
+        "https://github.com/guynhsichngeodiec/cc-skills-golang",
+        "https://github.com/guynhsichngeodiec/cc-skills-golang/blob/main/README.md"
+      ],
+      "totalScore": 60,
+      "scoreBreakdown": {
+        "aiRelevance": 30,
+        "xiaohongshuNarrative": 19,
+        "freshness": 13,
+        "credibility": 10,
+        "productionCost": 7
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai",
+          "agent",
+          "assistant",
+          "codex",
+          "claude",
+          "claude-code",
+          "gemini",
+          "opencode",
+          "openclaw",
+          "prompt",
+          "skills",
+          "coding"
+        ],
+        "story": [
+          "install",
+          "setup",
+          "cli",
+          "app",
+          "workflow"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai, agent, assistant, codex, claude, claude-code",
+        "小红书叙事关键词：install, setup, cli, app, workflow",
+        "最近 push 距今 0 天。",
+        "风险：未检测到 latest release，需要用 README 或提交记录判断版本状态。；成熟度上限将分数从 79 cap 到 60。"
+      ],
+      "rejectReason": "可进入 Top 3 对比；最终是否选用等待人审。"
+    },
+    {
+      "fullName": "liangdabiao/hyperframes-fix",
+      "name": "hyperframes-fix",
+      "owner": "liangdabiao",
+      "description": "HyperFrames-fix 一键生成可上传有流量视频 。目的是让 HyperFrames 生成视频适应国内需求，1 流畅的中文语音， 2 中文短视频样式新增， 3 优化整个生成视频流程。 基本上现在一键就可以完成横版竖版的快节奏短视频，例如随便丢给一个文章，一个doc，就能够制作视频！ 太棒！",
+      "url": "https://github.com/liangdabiao/hyperframes-fix",
+      "homepage": "https://linux.do/t/topic/2122909",
+      "language": "",
+      "topics": [],
+      "stars": 84,
+      "forks": 23,
+      "openIssues": 1,
+      "license": null,
+      "createdAt": "2026-05-01T01:24:19Z",
+      "updatedAt": "2026-05-14T06:06:20Z",
+      "pushedAt": "2026-05-07T01:15:47Z",
+      "defaultBranch": "main",
+      "archived": false,
+      "discoveredBy": "watchlist",
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/liangdabiao/hyperframes-fix/blob/main/README.md",
+        "length": 1483,
+        "summary": "HyperFrames-fix 一键生成可上传有流量视频 本项目目的是让 HyperFrames 生成视频适应国内需求，1 流畅的中文语音， 2 中文短视频样式新增， 3 优化整个生成视频流程。 HyperFrames-fix 可以一键生成可上传有流量视频：基本上现在一键就可以完成横版竖版的快节奏短视频，例如随便丢给一个文章，一个doc，就能够制作视频！ 太棒！希望能够帮佬赚钱发达！ 市场数据: Content Marketing Institute 2026报告:78%的营销团队面临\"内容产能不足\"问题，平均每个品牌每月需要产出120+条多平台内容。 小红书官方数据:2026年Q1，品牌方对AI生成内容的接受度从2024年的31%提升至67%。 Canva《2026设计趋势报告》:使用Al设计工具的营销团队内"
+      },
+      "latestRelease": null,
+      "packageHints": [],
+      "sourceLinks": [
+        "https://github.com/liangdabiao/hyperframes-fix",
+        "https://github.com/liangdabiao/hyperframes-fix/blob/main/README.md"
+      ],
+      "totalScore": 42,
+      "scoreBreakdown": {
+        "aiRelevance": 4,
+        "xiaohongshuNarrative": 19,
+        "freshness": 13,
+        "credibility": 4,
+        "productionCost": 2
+      },
+      "matchedKeywords": {
+        "ai": [
+          "ai"
+        ],
+        "story": [
+          "配置",
+          "安装",
+          "工具",
+          "效率"
+        ]
+      },
+      "reasons": [
+        "AI 相关关键词：ai",
+        "小红书叙事关键词：配置, 安装, 工具, 效率",
+        "最近 push 距今 7 天。",
+        "风险：未检测到有效 license，发布前需要人工确认授权。；未检测到 latest release，需要用 README 或提交记录判断版本状态。"
+      ],
+      "rejectReason": "综合分低于 45，除非当天没有更合适项目，否则不建议选。"
+    }
+  ]
+}

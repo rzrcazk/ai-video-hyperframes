@@ -1,0 +1,101 @@
+{
+  "generatedAt": "2026-05-14T07:37:33.675Z",
+  "status": "待人审",
+  "selected": {
+    "fullName": "esengine/DeepSeek-Reasonix",
+    "name": "DeepSeek-Reasonix",
+    "owner": "esengine",
+    "description": "DeepSeek-native AI coding agent for your terminal. Engineered around prefix-cache stability — leave it running.",
+    "url": "https://github.com/esengine/DeepSeek-Reasonix",
+    "homepage": "https://esengine.github.io/DeepSeek-Reasonix/",
+    "language": "TypeScript",
+    "topics": [
+      "agent",
+      "agent-framework",
+      "ai-agent",
+      "ai-coding",
+      "cli",
+      "coding-agent",
+      "deepseek",
+      "developer-tools",
+      "ink",
+      "llm",
+      "prompt-caching",
+      "r1",
+      "terminal",
+      "tool-use",
+      "tui",
+      "typescript"
+    ],
+    "stars": 1946,
+    "forks": 110,
+    "openIssues": 41,
+    "license": "MIT",
+    "createdAt": "2026-04-21T08:27:02Z",
+    "updatedAt": "2026-05-14T07:37:31Z",
+    "pushedAt": "2026-05-14T07:27:47Z",
+    "defaultBranch": "main",
+    "archived": false,
+    "discoveredBy": "search:ai-agent cli developer-tools",
+    "readme": {
+      "path": "README.md",
+      "url": "https://github.com/esengine/DeepSeek-Reasonix/blob/main/README.md",
+      "length": 16503,
+      "summary": "English · 简体中文 · Website · Guide · Architecture · Benchmarks A DeepSeek-native AI coding agent for your terminal. Engineered around prefix-cache stability — so token costs stay low across long sessions, and you can leave it running. [!TIP] Cache stability isn't a feature you turn on; it's an invariant the loop is designed around. That's the whole reason Reas"
+    },
+    "latestRelease": {
+      "name": "v0.38.0 — /copy + CLI reference",
+      "tagName": "v0.38.0",
+      "publishedAt": "2026-05-10T15:44:46Z",
+      "url": "https://github.com/esengine/DeepSeek-Reasonix/releases/tag/v0.38.0",
+      "bodySummary": "Headline: new /copy slash command — a vim/tmux-style copy mode that gives users a keyboard path to yank chat text from the alt-screen buffer, where terminal drag-select can't extend past the visible viewport. Plus a long-overdue docs/CLI-REFERENCE.md covering every shell subcommand, every slash, and every keybinding, linked from both READMEs and the website "
+    },
+    "packageHints": [
+      "npm install -g reasonix"
+    ],
+    "sourceLinks": [
+      "https://github.com/esengine/DeepSeek-Reasonix",
+      "https://github.com/esengine/DeepSeek-Reasonix/blob/main/README.md",
+      "https://github.com/esengine/DeepSeek-Reasonix/releases/tag/v0.38.0"
+    ],
+    "totalScore": 100,
+    "scoreBreakdown": {
+      "aiRelevance": 30,
+      "xiaohongshuNarrative": 25,
+      "freshness": 20,
+      "credibility": 15,
+      "productionCost": 10
+    },
+    "matchedKeywords": {
+      "ai": [
+        "ai",
+        "agent",
+        "assistant",
+        "claude",
+        "mcp",
+        "llm",
+        "prompt",
+        "skills",
+        "developer-tools",
+        "coding"
+      ],
+      "story": [
+        "install",
+        "cli",
+        "desktop",
+        "app",
+        "mcp",
+        "switch",
+        "workflow"
+      ]
+    },
+    "reasons": [
+      "AI 相关关键词：ai, agent, assistant, claude, mcp, llm",
+      "小红书叙事关键词：install, cli, desktop, app, mcp, switch",
+      "最近 push 距今 0 天。",
+      "latest release 距今 3 天。",
+      "检测到安装线索：npm install -g reasonix"
+    ],
+    "rejectReason": "可进入 Top 3 对比；最终是否选用等待人审。"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "seriesId": "open-source-review",
+  "audience": "小红书上的 AI 开发工具用户、独立开发者和技术学习者",
+  "timezone": "Asia/Shanghai",
+  "recentDays": 90,
+  "maxSearchResultsPerQuery": 4,
+  "maxCandidates": 24,
+  "topCount": 3,
+  "watchlist": [
+    "BigPizzaV3/CodexPlusPlus",
+    "farion1231/cc-switch",
+    "liangdabiao/hyperframes-fix"
+  ],
+  "searchQueries": [
+    "codex ai coding assistant",
+    "claude-code mcp developer-tools",
+    "gemini-cli ai tools",
+    "opencode ai coding assistant",
+    "mcp desktop app developer tools",
+    "ai-agent cli developer-tools"
+  ],
+  "aiKeywords": [
+    "ai",
+    "agent",
+    "assistant",
+    "codex",
+    "claude",
+    "claude-code",
+    "gemini",
+    "mcp",
+    "opencode",
+    "openclaw",
+    "llm",
+    "prompt",
+    "skills",
+    "developer-tools",
+    "coding"
+  ],
+  "storyKeywords": [
+    "install",
+    "setup",
+    "cli",
+    "desktop",
+    "app",
+    "mcp",
+    "provider",
+    "switch",
+    "manage",
+    "workflow",
+    "配置",
+    "安装",
+    "切换",
+    "管理",
+    "工具",
+    "痛点",
+    "效率"
+  ],
+  "weights": {
+    "aiRelevance": 30,
+    "xiaohongshuNarrative": 25,
+    "freshness": 20,
+    "credibility": 15,
+    "productionCost": 10
+  },
+  "voice": {
+    "provider": "edge-tts",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "label": "晓云-edge-tts",
+    "rate": "natural",
+    "note": "默认自然语速；不得通过变速、拉伸或补静音伪装目标时长。"
+  },
+  "video": {
+    "platform": "小红书",
+    "orientation": "vertical",
+    "width": 1080,
+    "height": 1920,
+    "targetDurationSeconds": 80,
+    "durationRangeSeconds": [60, 90],
+    "sceneBeats": [
+      { "id": "hook", "duration": 3, "label": "爆点开场：高能评价 + 项目名 / star 数" },
+      { "id": "pain", "duration": 10, "label": "主要解决的问题" },
+      { "id": "proof", "duration": 15, "label": "GitHub / README / 官网证据" },
+      { "id": "demo", "duration": 20, "label": "实操：安装 / 运行 / 点击 / 配置" },
+      { "id": "pitfall", "duration": 15, "label": "避坑：环境 / API Key / 权限 / 依赖" },
+      { "id": "fit", "duration": 10, "label": "适合谁，不适合谁" }
+    ]
+  },
+  "publishing": {
+    "platform": "小红书",
+    "titleCount": 3,
+    "descriptionStyle": "工具安利 + 核心痛点 + 适合人群 + 上手路径 + 话题标签",
+    "hashtags": ["AI工具", "开源项目", "开发者工具", "AI编程", "效率工具"],
+    "rules": [
+      "标题优先包含项目名、核心痛点或可验证事实",
+      "简介必须基于 README、release、license、安装要求和口播内容",
+      "不得夸大效果，不把未验证社区传闻写成事实"
+    ]
+  },
+  "visualStyle": {
+    "name": "亮色实录工具安利风",
+    "interfacePriority": ["GitHub 页面", "README 关键区域", "官网 / 文档页", "终端窗口", "设置页", "运行结果"],
+    "hookWords": ["夯到爆", "几千 star 不是白给的", "AI 开发党必看", "终于有人做了"],
+    "factTags": ["stars", "license", "支持平台", "安装门槛", "是否免费/开源", "访问日期"],
+    "annotationRules": {
+      "red": "坑点、注意事项、关键点击区、错误处理",
+      "yellow": "开头爆点、收益词、值得收藏的重点",
+      "blue": "链接、按钮、操作入口、下一步动作"
+    }
+  }
+}

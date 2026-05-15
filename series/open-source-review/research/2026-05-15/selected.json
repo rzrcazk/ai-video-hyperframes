@@ -1,0 +1,106 @@
+{
+  "generatedAt": "2026-05-15T01:58:55.670Z",
+  "status": "待人审",
+  "selected": {
+    "fullName": "farion1231/cc-switch",
+    "name": "cc-switch",
+    "owner": "farion1231",
+    "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Gemini CLI & Hermes Agent. Only official website: ccswitch.io",
+    "url": "https://github.com/farion1231/cc-switch",
+    "homepage": "https://ccswitch.io",
+    "language": "Rust",
+    "topics": [
+      "ai-tools",
+      "claude-code",
+      "codex",
+      "desktop-app",
+      "hermes",
+      "hermes-agent",
+      "mcp",
+      "minimax",
+      "omo",
+      "open-source",
+      "openclaw",
+      "openclaw-ui",
+      "opencode",
+      "provider-management",
+      "rust",
+      "skills",
+      "skills-management",
+      "tauri",
+      "typescript",
+      "wsl-support"
+    ],
+    "stars": 70863,
+    "forks": 4548,
+    "openIssues": 864,
+    "license": "MIT",
+    "createdAt": "2025-08-04T14:16:16Z",
+    "updatedAt": "2026-05-15T01:48:31Z",
+    "pushedAt": "2026-05-14T18:41:39Z",
+    "defaultBranch": "main",
+    "archived": false,
+    "discoveredBy": "watchlist",
+    "readme": {
+      "path": "README.md",
+      "url": "https://github.com/farion1231/cc-switch/blob/main/README.md",
+      "length": 33620,
+      "summary": "CC Switch The All-in-One Manager for Claude Code, Codex, Gemini CLI, OpenCode, OpenClaw & Hermes Agent [ [ [ [ 🌐 The Only Official Website: [ccswitch.io English [中文 [日本語 [Changelog ❤️Sponsor [Want to appear here? Click to collapse [ MiniMax-M2.7 is a next-generation large language model designed for autonomous evolution and real-world productivity. Unlike t"
+    },
+    "latestRelease": {
+      "name": "CC Switch v3.14.1",
+      "tagName": "v3.14.1",
+      "publishedAt": "2026-04-23T13:41:33Z",
+      "url": "https://github.com/farion1231/cc-switch/releases/tag/v3.14.1",
+      "bodySummary": "CC Switch v3.14.1 Tray usage visibility, Codex OAuth stability fixes, Skills import/install reliability, and removal of the Hermes config health scanner [中文版 → [日本語版 → --- Overview CC Switch v3.14.1 is a patch release following v3.14.0, focused on Codex OAuth reverse-proxy stability , tray usage visibility , Skills import / install reliability , Gemini sessi"
+    },
+    "packageHints": [],
+    "sourceLinks": [
+      "https://github.com/farion1231/cc-switch",
+      "https://github.com/farion1231/cc-switch/blob/main/README.md",
+      "https://github.com/farion1231/cc-switch/releases/tag/v3.14.1"
+    ],
+    "totalScore": 94,
+    "scoreBreakdown": {
+      "aiRelevance": 30,
+      "xiaohongshuNarrative": 25,
+      "freshness": 18,
+      "credibility": 15,
+      "productionCost": 6
+    },
+    "matchedKeywords": {
+      "ai": [
+        "ai",
+        "agent",
+        "assistant",
+        "codex",
+        "claude",
+        "claude-code",
+        "gemini",
+        "mcp",
+        "opencode",
+        "openclaw",
+        "llm",
+        "skills",
+        "coding"
+      ],
+      "story": [
+        "cli",
+        "desktop",
+        "app",
+        "mcp",
+        "provider",
+        "switch",
+        "manage",
+        "workflow"
+      ]
+    },
+    "reasons": [
+      "AI 相关关键词：ai, agent, assistant, codex, claude, claude-code",
+      "小红书叙事关键词：cli, desktop, app, mcp, provider, switch",
+      "最近 push 距今 0 天。",
+      "latest release 距今 21 天。"
+    ],
+    "rejectReason": "可进入 Top 3 对比；最终是否选用等待人审。"
+  }
+}

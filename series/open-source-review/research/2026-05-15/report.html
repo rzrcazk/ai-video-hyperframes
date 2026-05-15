@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 开源日更报告 - 2026-05-15</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #18212f;
+      --muted: #667085;
+      --line: #d9e2ef;
+      --bg: #f6f8fb;
+      --panel: #ffffff;
+      --ok: #16835f;
+      --warn: #b26a00;
+      --bad: #c24132;
+      --blue: #2563eb;
+      --violet: #7c3aed;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    main { max-width: 1180px; margin: 0 auto; padding: 28px 20px 40px; }
+    header {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 20px;
+      align-items: start;
+      margin-bottom: 22px;
+    }
+    h1 { margin: 0 0 8px; font-size: clamp(28px, 4vw, 46px); line-height: 1.08; letter-spacing: 0; }
+    h2 { margin: 0 0 14px; font-size: 20px; }
+    h3 { margin: 0 0 8px; font-size: 16px; }
+    p { margin: 0; }
+    .sub { color: var(--muted); max-width: 740px; }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 32px;
+      padding: 6px 11px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--panel);
+      color: var(--muted);
+      font-size: 13px;
+      white-space: nowrap;
+    }
+    .pill.ok { color: var(--ok); border-color: #a7f3d0; background: #ecfdf5; }
+    .pill.bad { color: var(--bad); border-color: #fecaca; background: #fef2f2; }
+    .grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; }
+    section, .metric, .item {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: 0 10px 24px rgba(16, 24, 40, 0.04);
+    }
+    section { padding: 18px; }
+    .span-8 { grid-column: span 8; }
+    .span-4 { grid-column: span 4; }
+    .span-12 { grid-column: span 12; }
+    .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 18px 0; }
+    .metric { padding: 14px; }
+    .metric .label { color: var(--muted); font-size: 13px; }
+    .metric .value { display: block; margin-top: 4px; font-size: 26px; font-weight: 760; }
+    .flow { width: 100%; height: auto; display: block; }
+    .list { display: grid; gap: 10px; }
+    .item { padding: 13px; }
+    .row { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+    .score { font-size: 22px; font-weight: 760; color: var(--blue); }
+    .muted { color: var(--muted); font-size: 13px; }
+    .reason { margin-top: 8px; color: #344054; font-size: 14px; }
+    .error {
+      border-left: 4px solid var(--bad);
+      background: #fff7f6;
+    }
+    ol { margin: 0; padding-left: 22px; }
+    li + li { margin-top: 7px; }
+    code { background: #eef2f7; padding: 1px 5px; border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    @media (max-width: 860px) {
+      header { grid-template-columns: 1fr; }
+      .span-8, .span-4 { grid-column: span 12; }
+      .metrics { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 560px) {
+      main { padding: 20px 14px 32px; }
+      .metrics { grid-template-columns: 1fr; }
+      .row { display: block; }
+      .score { margin-top: 4px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>今日选题：farion1231/cc-switch</h1>
+        <p class="sub">日期 2026-05-15，阶段 <code>draft</code>。这页给人看：先看状态流，再看选题和下一步；详细材料仍保留在 Markdown / JSON 里给 AI 和脚本使用。</p>
+      </div>
+      <span class="pill ok">已完成</span>
+    </header>
+
+    <div class="metrics">
+      <div class="metric"><span class="label">候选数</span><span class="value">24</span></div>
+      <div class="metric"><span class="label">抓取失败</span><span class="value">0</span></div>
+      <div class="metric"><span class="label">Top 分数</span><span class="value">100</span></div>
+      <div class="metric"><span class="label">待人审项目</span><span class="value">1</span></div>
+    </div>
+
+    <div class="grid">
+      <section class="span-8">
+        <h2>流水线状态</h2>
+        <svg class="flow" viewBox="0 0 740 154" role="img" aria-label="抓候选到评分排序再到草稿生成的流水线状态图">
+    <defs>
+      <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+        <path d="M0,0 L0,6 L7,3 z" fill="#64748b"/>
+      </marker>
+    </defs>
+    <path d="M238 76 L290 76" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/><path d="M488 76 L540 76" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+    <g>
+      <rect x="38" y="24" width="190" height="104" rx="8" fill="#ecfdf5" stroke="#16835f" stroke-width="2"/>
+      <text x="56" y="58" fill="#106247" font-size="18" font-weight="700">抓候选</text>
+      <text x="56" y="86" fill="#475569" font-size="13">candidates.json</text>
+      <text x="56" y="110" fill="#106247" font-size="13" font-weight="700">完成</text>
+    </g><g>
+      <rect x="288" y="24" width="190" height="104" rx="8" fill="#ecfdf5" stroke="#16835f" stroke-width="2"/>
+      <text x="306" y="58" fill="#106247" font-size="18" font-weight="700">评分排序</text>
+      <text x="306" y="86" fill="#475569" font-size="13">scores.json</text>
+      <text x="306" y="110" fill="#106247" font-size="13" font-weight="700">完成</text>
+    </g><g>
+      <rect x="538" y="24" width="190" height="104" rx="8" fill="#ecfdf5" stroke="#16835f" stroke-width="2"/>
+      <text x="556" y="58" fill="#106247" font-size="18" font-weight="700">生成草稿</text>
+      <text x="556" y="86" fill="#475569" font-size="13">research.md / script.md / storyboard.md / episode.yaml</text>
+      <text x="556" y="110" fill="#106247" font-size="13" font-weight="700">完成</text>
+    </g>
+  </svg>
+      </section>
+
+      <section class="span-4 ">
+        <h2>下一步</h2>
+
+        <ol><li>人工打开 <code>research.md</code> 核对 README、release、license、issue 等易变事实。</li><li>修改 <code>script.md</code> 到自然口播，再进入正式 episode、音频和视频制作。</li><li>正式交付前按 AGENTS.md 归档旧版 dist，并生成小红书发布文案。</li></ol>
+      </section>
+
+      <section class="span-8">
+        <h2>Top 3 候选</h2>
+        <div class="list">
+          <div class="item">
+    <div class="row">
+      <h3>1. <a href="https://github.com/esengine/DeepSeek-Reasonix">esengine/DeepSeek-Reasonix</a></h3>
+      <span class="score">100/100</span>
+    </div>
+    <p class="muted">TypeScript · MIT · 2356 stars</p>
+    <p class="reason">可进入 Top 3 对比；最终是否选用等待人审。</p>
+  </div><div class="item">
+    <div class="row">
+      <h3>2. <a href="https://github.com/farion1231/cc-switch">farion1231/cc-switch</a></h3>
+      <span class="score">94/100</span>
+    </div>
+    <p class="muted">Rust · MIT · 70863 stars</p>
+    <p class="reason">可进入 Top 3 对比；最终是否选用等待人审。</p>
+  </div><div class="item">
+    <div class="row">
+      <h3>3. <a href="https://github.com/modu-ai/moai-adk">modu-ai/moai-adk</a></h3>
+      <span class="score">90/100</span>
+    </div>
+    <p class="muted">Go · Apache-2.0 · 1006 stars</p>
+    <p class="reason">可进入 Top 3 对比；最终是否选用等待人审。</p>
+  </div>
+        </div>
+      </section>
+
+      <section class="span-4">
+        <h2>当前选题</h2>
+        <div class="list">
+    <div class="item">
+      <h3><a href="https://github.com/farion1231/cc-switch">farion1231/cc-switch</a></h3>
+      <p class="reason">把 Claude Code、Codex、Gemini CLI 等 AI 编程工具的配置集中管理。</p>
+      <p class="muted">Rust · MIT · 70863 stars</p>
+    </div>
+  </div>
+      </section>
+
+      <section class="span-12">
+        <h2>给 AI / 给用户的文件分工</h2>
+        <div class="list">
+          <div class="item"><strong>给 AI 和脚本：</strong><code>candidates.json</code>、<code>scores.json</code>、<code>selected.json</code>、<code>research.md</code>、<code>script.md</code>、<code>storyboard.md</code>。</div>
+          <div class="item"><strong>给用户：</strong><code>report.html</code> 用状态流、Top 对比和行动清单表达关系，不要求用户通读长 Markdown。</div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

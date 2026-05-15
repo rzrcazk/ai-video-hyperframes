@@ -1,0 +1,24 @@
+title: "这个 AI 开发工具值得看吗：DeepSeek-Reasonix"
+series: "open-source-review"
+episode_id: "deepseek-reasonix"
+audience: "小红书上的 AI 开发工具用户、独立开发者和技术学习者"
+duration_target: "60-90s"
+status: "待人审"
+voice:
+  provider: "edge-tts"
+  voice: "zh-CN-XiaoxiaoNeural"
+  label: "晓云-edge-tts"
+  rate: "natural"
+  note: "默认自然语速；不得通过变速、拉伸或补静音伪装目标时长。"
+video:
+  platform: "小红书"
+  width: 1080
+  height: 1920
+  mode: "资料卡 + 模拟 UI + 代码/命令 + 对比表 + 结论卡"
+outputs:
+  render: "dist/open-source-review/DeepSeek-Reasonix/视频/晓云-edge-tts.mp4"
+sources:
+  - "https://github.com/esengine/DeepSeek-Reasonix"
+  - "https://github.com/esengine/DeepSeek-Reasonix/blob/main/README.md"
+  - "https://github.com/esengine/DeepSeek-Reasonix/releases/tag/v0.38.0"
+notes: "易变事实需发布前重新联网确认；正式交付前按 AGENTS.md 归档旧版 dist。"

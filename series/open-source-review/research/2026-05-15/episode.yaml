@@ -1,0 +1,27 @@
+title: "这个 AI 开发工具夯在哪：cc-switch"
+series: "open-source-review"
+episode_id: "cc-switch"
+audience: "小红书上的 AI 开发工具用户、独立开发者和技术学习者"
+duration_target: "60-90s"
+status: "待人审"
+voice:
+  provider: "edge-tts"
+  voice: "zh-CN-XiaoxiaoNeural"
+  label: "晓云-edge-tts"
+  rate: "natural"
+  note: "默认自然语速；不得通过变速、拉伸或补静音伪装目标时长。"
+video:
+  platform: "小红书"
+  width: 1080
+  height: 1920
+  mode: "亮色实录工具安利风：真实界面 + 鼠标点击 + 事实标签 + 避坑卡 + 结论卡"
+outputs:
+  render: "dist/open-source-review/cc-switch/视频/晓云-edge-tts.mp4"
+publishing:
+  platform: "小红书"
+  copy: "series/open-source-review/research/2026-05-15/小红书发布文案.md"
+sources:
+  - "https://github.com/farion1231/cc-switch"
+  - "https://github.com/farion1231/cc-switch/blob/main/README.md"
+  - "https://github.com/farion1231/cc-switch/releases/tag/v3.14.1"
+notes: "易变事实需发布前重新联网确认；正式交付前按 AGENTS.md 归档旧版 dist。"

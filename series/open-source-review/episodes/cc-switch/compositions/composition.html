@@ -1,0 +1,684 @@
+<template id="cc-switch-template">
+  <div id="cc-switch" data-composition-id="cc-switch" data-width="1080" data-height="1920">
+    <div class="desktop-bg" data-layout-ignore></div>
+
+    <section id="scene-hook" class="scene clip" data-start="0" data-duration="8" data-track-index="1">
+      <div class="scene-content hook-layout">
+        <div class="eyebrow">AI 开发党必看</div>
+        <h1>7 万 star<br />不是白给的</h1>
+        <p>cc-switch 把多 AI 编程工具配置收进一个桌面 App。</p>
+        <div class="tag-row">
+          <span>MIT</span>
+          <span>Rust / Tauri</span>
+          <span>Win / macOS / Linux</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="scene-problem" class="scene clip" data-start="8" data-duration="14" data-track-index="2">
+      <div class="scene-content problem-layout">
+        <div class="step-label danger">痛点不是聊天</div>
+        <h2>多 Agent 配置<br />开始变成一堆入口</h2>
+        <div class="tool-grid">
+          <div>Claude Code</div>
+          <div>Codex</div>
+          <div>Gemini CLI</div>
+          <div>OpenCode</div>
+          <div>OpenClaw</div>
+        </div>
+        <div class="pain-row">
+          <span>provider</span>
+          <span>MCP</span>
+          <span>Skills</span>
+          <span>Prompt</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="scene-app" class="scene clip" data-start="22" data-duration="13" data-track-index="3">
+      <div class="scene-content app-layout">
+        <div class="narrative">
+          <div class="step-label blue">真实界面</div>
+          <h2>一个桌面 App 管多个 AI CLI</h2>
+          <p>README 信息展示了 provider 列表、当前使用状态和用量信息。</p>
+        </div>
+        <div class="mock-window main-shot">
+          <div class="mock-top"><span></span><span></span><span></span><b>CC Switch</b><em>Claude · Codex · Gemini</em></div>
+          <div class="provider-list">
+            <div><strong>PackyCode</strong><small>Currently Using · Used 157.47 · Remaining 52.53 USD</small></div>
+            <div><strong>MiniMax</strong><small>https://api.minimax.io · provider preset</small></div>
+            <div><strong>Kimi For Coding</strong><small>coding-plan usage · tray quick switch</small></div>
+            <div><strong>DeepSeek</strong><small>model service · API endpoint</small></div>
+          </div>
+          <div class="mock-caption">Provider 列表 · 当前使用 · 用量显示</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="scene-manage" class="scene clip" data-start="35" data-duration="17" data-track-index="4">
+      <div class="scene-content manage-layout">
+        <div class="narrative">
+          <div class="step-label yellow">它管什么</div>
+          <h2>不用手动翻 JSON、TOML 或 env</h2>
+        </div>
+        <div class="manager-map">
+          <div class="hub">CC Switch</div>
+          <div class="node n1">Provider</div>
+          <div class="node n2">MCP Server</div>
+          <div class="node n3">Skills</div>
+          <div class="node n4">Prompt</div>
+          <div class="node n5">Session</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="scene-facts" class="scene clip" data-start="52" data-duration="16" data-track-index="5">
+      <div class="scene-content facts-layout">
+        <div class="narrative">
+          <div class="step-label green">GitHub 证据</div>
+          <h2>跨平台、MIT、v3.14.1</h2>
+          <p>最新 release 聚焦 Codex OAuth 稳定性、托盘用量显示和 Skills 安装可靠性。</p>
+        </div>
+        <div class="repo-card">
+          <div class="window-bar"><span></span><span></span><span></span><b>github.com/farion1231/cc-switch</b></div>
+          <div class="repo-title"><small>farion1231 /</small><strong>cc-switch</strong><em>MIT</em></div>
+          <div class="repo-desc">All-in-One Manager for Claude Code, Codex, Gemini CLI, OpenCode, OpenClaw & Hermes Agent</div>
+          <div class="repo-grid">
+            <div><b>70k+</b><span>Stars</span></div>
+            <div><b>Rust</b><span>Language</span></div>
+            <div><b>v3.14.1</b><span>Release</span></div>
+          </div>
+          <div class="release-note">checked 2026-05-15 · Windows / macOS / Linux</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="scene-audience" class="scene clip" data-start="68" data-duration="14" data-track-index="6">
+      <div class="scene-content audience-layout">
+        <div class="step-label blue">适合谁</div>
+        <h2>工具越多，价值越明显</h2>
+        <div class="compare-grid">
+          <div class="yes"><span>适合</span><strong>多 Agent、多 key、多 provider 的开发者</strong></div>
+          <div class="no"><span>先收藏</span><strong>只用一个 AI 编程工具，配置很简单的人</strong></div>
+        </div>
+        <div class="mock-window add-shot">
+          <div class="mock-top"><span></span><span></span><span></span><b>Add Provider</b><em>50+ presets</em></div>
+          <div class="preset-grid">
+            <div>OpenAI</div><div>Anthropic</div><div>Gemini</div><div>DeepSeek</div>
+            <div>Bedrock</div><div>NVIDIA NIM</div><div>MiniMax</div><div>Kimi</div>
+          </div>
+          <div class="mock-caption">Add Provider · presets · one-click switch</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="scene-risk" class="scene clip" data-start="82" data-duration="9.464" data-track-index="7">
+      <div class="scene-content close-layout">
+        <div class="step-label danger">别只看 star 数就冲</div>
+        <h2>上手前先看三件事</h2>
+        <div class="checklist">
+          <div><b>1</b><span>下载对应系统 release</span></div>
+          <div><b>2</b><span>切换后可能要重启 CLI</span></div>
+          <div><b>3</b><span>配置和 key 要有权限与备份策略</span></div>
+        </div>
+        <p>被多 Agent 配置折腾过，可以试一次；配置简单，先收藏观察。</p>
+      </div>
+    </section>
+
+    <div id="cursor" class="cursor clip" data-start="22.3" data-duration="58" data-track-index="20">
+      <span class="cursor-ring"></span>
+    </div>
+    <div id="wipe-1" class="wipe clip" data-start="7.65" data-duration="0.55" data-track-index="11" data-layout-allow-overflow></div>
+    <div id="wipe-2" class="wipe clip" data-start="21.65" data-duration="0.55" data-track-index="12" data-layout-allow-overflow></div>
+    <div id="wipe-3" class="wipe clip" data-start="34.65" data-duration="0.55" data-track-index="13" data-layout-allow-overflow></div>
+    <div id="wipe-4" class="wipe clip" data-start="51.65" data-duration="0.55" data-track-index="14" data-layout-allow-overflow></div>
+    <div id="wipe-5" class="wipe clip" data-start="67.65" data-duration="0.55" data-track-index="15" data-layout-allow-overflow></div>
+    <div id="wipe-6" class="wipe clip" data-start="81.65" data-duration="0.55" data-track-index="16" data-layout-allow-overflow></div>
+    <div id="watermark" class="watermark clip" data-start="0" data-duration="91.464" data-track-index="21">cc-switch 开源项目讲解</div>
+
+    <div id="caption-1" class="caption clip" data-start="0.1" data-duration="4.5" data-track-index="30">7 万 star 不是白给的，cc-switch 今天可以看。</div>
+    <div id="caption-2" class="caption clip" data-start="4.64" data-duration="13.45" data-track-index="30">它解决的是多 AI 编程工具的配置问题。</div>
+    <div id="caption-3" class="caption clip" data-start="18.19" data-duration="15.38" data-track-index="30">一个界面切模型、管 MCP、整理 Skills 和 Prompt。</div>
+    <div id="caption-4" class="caption clip" data-start="33.68" data-duration="17.95" data-track-index="30">Rust / Tauri，跨平台，MIT，release v3.14.1。</div>
+    <div id="caption-5" class="caption clip" data-start="51.75" data-duration="14.0" data-track-index="30">多 Agent、多 key、多配置入口，它就越有用。</div>
+    <div id="caption-6" class="caption clip" data-start="65.9" data-duration="15.35" data-track-index="30">上手前确认 release、重启要求、权限和备份。</div>
+    <div id="caption-7" class="caption clip" data-start="81.39" data-duration="9.95" data-track-index="30">被多 Agent 配置折腾过，值得试一次。</div>
+
+    <style>
+      #cc-switch {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        color: #111827;
+        background: #f5f7fb;
+        font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+      #cc-switch * { box-sizing: border-box; }
+      .desktop-bg {
+        position: absolute;
+        inset: 0;
+        background:
+          linear-gradient(145deg, rgba(255, 214, 10, 0.32), transparent 34%),
+          linear-gradient(320deg, rgba(37, 99, 235, 0.16), transparent 42%),
+          #f5f7fb;
+      }
+      .desktop-bg::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        opacity: 0.48;
+        background-image:
+          linear-gradient(rgba(15, 23, 42, 0.06) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(15, 23, 42, 0.06) 1px, transparent 1px);
+        background-size: 60px 60px;
+      }
+      .scene {
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        visibility: hidden;
+      }
+      #scene-hook {
+        opacity: 1;
+        visibility: visible;
+      }
+      .scene-content {
+        width: 100%;
+        height: 100%;
+        padding: 92px 72px 210px;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        position: relative;
+        z-index: 2;
+      }
+      .eyebrow,
+      .step-label {
+        width: max-content;
+        max-width: 100%;
+        border: 1px solid rgba(156, 163, 175, 0.38);
+        border-radius: 999px;
+        padding: 12px 20px;
+        color: #111827;
+        font-size: 26px;
+        font-weight: 850;
+        letter-spacing: 0;
+        background: rgba(255, 255, 255, 0.94);
+        box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+      }
+      .step-label.danger { color: #ef233c; border-color: rgba(239, 35, 60, 0.52); }
+      .step-label.blue { color: #2563eb; border-color: rgba(37, 99, 235, 0.48); }
+      .step-label.yellow { color: #111827; border-color: rgba(251, 191, 36, 0.72); background: #ffd60a; }
+      .step-label.green { color: #166534; border-color: rgba(22, 163, 74, 0.54); }
+      h1 {
+        font-size: 116px;
+        line-height: 1.03;
+        letter-spacing: 0;
+        max-width: 940px;
+      }
+      h2 {
+        font-size: 74px;
+        line-height: 1.06;
+        letter-spacing: 0;
+      }
+      p {
+        max-width: 900px;
+        color: #334155;
+        font-size: 34px;
+        line-height: 1.45;
+        font-weight: 650;
+      }
+      .hook-layout { justify-content: center; }
+      .hook-layout h1 {
+        background: #ffd60a;
+        width: max-content;
+        max-width: 100%;
+        padding: 26px 32px 34px;
+        border: 4px solid #111827;
+        box-shadow: 18px 18px 0 #111827;
+      }
+      .tag-row,
+      .pain-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+      }
+      .tag-row span,
+      .pain-row span {
+        padding: 14px 18px;
+        border-radius: 999px;
+        background: #ffffff;
+        border: 1px solid rgba(15, 23, 42, 0.12);
+        color: #111827;
+        font-size: 27px;
+        font-weight: 800;
+      }
+      .problem-layout { justify-content: center; }
+      .tool-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+      .tool-grid div {
+        min-height: 108px;
+        padding: 24px;
+        border: 2px solid rgba(37, 99, 235, 0.26);
+        border-radius: 8px;
+        background: #ffffff;
+        color: #111827;
+        font-size: 34px;
+        font-weight: 850;
+        box-shadow: 0 14px 34px rgba(15, 23, 42, 0.08);
+      }
+      .tool-grid div:last-child { grid-column: span 2; }
+      .narrative {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+      }
+      .mock-window,
+      .repo-card {
+        border-radius: 8px;
+        border: 2px solid rgba(15, 23, 42, 0.12);
+        background: #ffffff;
+        box-shadow: 0 22px 55px rgba(15, 23, 42, 0.16);
+        overflow: hidden;
+      }
+      .main-shot {
+        width: 930px;
+        transform: rotate(-1.2deg);
+      }
+      .add-shot {
+        width: 810px;
+        align-self: center;
+      }
+      .mock-top {
+        height: 58px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 0 18px;
+        background: #eef2f7;
+        color: #111827;
+      }
+      .mock-top span {
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+        background: #ef233c;
+      }
+      .mock-top span:nth-child(2) { background: #fbbf24; }
+      .mock-top span:nth-child(3) { background: #16a34a; }
+      .mock-top b {
+        font-size: 24px;
+        font-weight: 900;
+      }
+      .mock-top em {
+        margin-left: auto;
+        color: #64748b;
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 800;
+      }
+      .provider-list {
+        display: grid;
+        gap: 14px;
+        padding: 26px;
+        background: #ffffff;
+      }
+      .provider-list div {
+        padding: 22px;
+        border-radius: 8px;
+        border: 1px solid rgba(15, 23, 42, 0.1);
+        background: #f8fafc;
+      }
+      .provider-list strong {
+        display: block;
+        color: #111827;
+        font-size: 33px;
+      }
+      .provider-list small {
+        display: block;
+        margin-top: 8px;
+        color: #2563eb;
+        font-size: 22px;
+        font-weight: 800;
+      }
+      .preset-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+        padding: 26px;
+        background: #ffffff;
+      }
+      .preset-grid div {
+        min-height: 76px;
+        display: grid;
+        place-items: center;
+        border-radius: 8px;
+        background: #f8fafc;
+        border: 1px solid rgba(37, 99, 235, 0.22);
+        color: #2563eb;
+        font-size: 26px;
+        font-weight: 900;
+      }
+      .mock-caption {
+        padding: 16px 20px;
+        color: #2563eb;
+        font-size: 24px;
+        font-weight: 850;
+        background: #f8fafc;
+      }
+      .manager-map {
+        position: relative;
+        flex: 1;
+        min-height: 840px;
+      }
+      .hub,
+      .node {
+        position: absolute;
+        display: grid;
+        place-items: center;
+        text-align: center;
+        border-radius: 8px;
+        box-shadow: 0 18px 45px rgba(15, 23, 42, 0.16);
+        font-weight: 900;
+      }
+      .hub {
+        left: 300px;
+        top: 310px;
+        width: 340px;
+        height: 180px;
+        background: #ffd60a;
+        border: 4px solid #111827;
+        color: #111827;
+        font-size: 50px;
+      }
+      .node {
+        width: 250px;
+        height: 110px;
+        background: #ffffff;
+        border: 2px solid rgba(37, 99, 235, 0.34);
+        color: #2563eb;
+        font-size: 32px;
+      }
+      .n1 { left: 20px; top: 120px; }
+      .n2 { right: 24px; top: 120px; }
+      .n3 { left: 20px; bottom: 130px; }
+      .n4 { right: 24px; bottom: 130px; }
+      .n5 { left: 345px; top: 620px; }
+      .repo-card { padding: 0; }
+      .window-bar {
+        height: 54px;
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        padding: 0 20px;
+        color: #64748b;
+        background: #eef2f7;
+        font-size: 18px;
+        font-weight: 800;
+      }
+      .window-bar span {
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+        background: #ef233c;
+      }
+      .window-bar span:nth-child(2) { background: #fbbf24; }
+      .window-bar span:nth-child(3) { background: #16a34a; }
+      .repo-title {
+        display: flex;
+        align-items: end;
+        gap: 12px;
+        padding: 32px 30px 18px;
+      }
+      .repo-title small { color: #64748b; font-size: 30px; font-weight: 750; }
+      .repo-title strong { color: #2563eb; font-size: 46px; }
+      .repo-title em {
+        margin-left: auto;
+        padding: 8px 14px;
+        border-radius: 999px;
+        background: #ecfdf5;
+        color: #166534;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 850;
+      }
+      .repo-desc {
+        margin: 0 30px 24px;
+        color: #334155;
+        font-size: 28px;
+        line-height: 1.35;
+        font-weight: 700;
+      }
+      .repo-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+        padding: 0 30px 26px;
+      }
+      .repo-grid div {
+        padding: 18px 14px;
+        border-radius: 8px;
+        background: #f8fafc;
+        border: 1px solid rgba(15, 23, 42, 0.08);
+      }
+      .repo-grid b { display: block; font-size: 32px; color: #111827; }
+      .repo-grid span { color: #64748b; font-size: 20px; font-weight: 800; }
+      .release-note {
+        padding: 18px 30px 24px;
+        border-top: 1px solid rgba(15, 23, 42, 0.08);
+        color: #2563eb;
+        font-size: 24px;
+        font-weight: 850;
+      }
+      .audience-layout {
+        gap: 22px;
+      }
+      .compare-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+      .compare-grid div {
+        min-height: 178px;
+        padding: 24px;
+        border-radius: 8px;
+        background: #ffffff;
+        box-shadow: 0 15px 35px rgba(15, 23, 42, 0.10);
+      }
+      .compare-grid span {
+        display: block;
+        margin-bottom: 10px;
+        color: #64748b;
+        font-size: 24px;
+        font-weight: 850;
+      }
+      .compare-grid strong {
+        display: block;
+        color: #111827;
+        font-size: 31px;
+        line-height: 1.25;
+      }
+      .yes { border: 3px solid rgba(22, 163, 74, 0.42); }
+      .no { border: 3px solid rgba(239, 35, 60, 0.28); }
+      .close-layout { justify-content: center; }
+      .checklist {
+        display: grid;
+        gap: 18px;
+      }
+      .checklist div {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+        min-height: 120px;
+        padding: 24px;
+        border-radius: 8px;
+        background: #ffffff;
+        border: 2px solid rgba(239, 35, 60, 0.22);
+        box-shadow: 0 14px 34px rgba(15, 23, 42, 0.08);
+      }
+      .checklist b {
+        display: grid;
+        place-items: center;
+        flex: 0 0 56px;
+        height: 56px;
+        border-radius: 50%;
+        background: #ef233c;
+        color: #ffffff;
+        font-size: 28px;
+      }
+      .checklist span {
+        color: #111827;
+        font-size: 34px;
+        line-height: 1.25;
+        font-weight: 850;
+      }
+      .watermark {
+        position: absolute;
+        top: 30px;
+        right: 34px;
+        z-index: 30;
+        padding: 10px 14px;
+        border-radius: 999px;
+        color: #334155;
+        background: rgba(255, 255, 255, 0.78);
+        border: 1px solid rgba(15, 23, 42, 0.10);
+        font-size: 20px;
+        font-weight: 800;
+      }
+      .caption {
+        position: absolute;
+        left: 56px;
+        right: 56px;
+        bottom: 64px;
+        z-index: 35;
+        min-height: 118px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 16px 22px;
+        border-radius: 8px;
+        color: #ffffff;
+        background: rgba(15, 23, 42, 0.86);
+        font-size: 40px;
+        line-height: 1.22;
+        font-weight: 900;
+        text-shadow:
+          -2px -2px 0 #0f172a,
+          2px -2px 0 #0f172a,
+          -2px 2px 0 #0f172a,
+          2px 2px 0 #0f172a;
+        opacity: 0;
+        visibility: hidden;
+      }
+      .cursor {
+        position: absolute;
+        z-index: 32;
+        left: 760px;
+        top: 530px;
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        background: #ffffff;
+        border: 4px solid #2563eb;
+        box-shadow: 0 0 0 8px rgba(37, 99, 235, 0.18), 0 14px 28px rgba(15, 23, 42, 0.25);
+      }
+      .cursor-ring {
+        position: absolute;
+        inset: -18px;
+        border-radius: 50%;
+        border: 4px solid rgba(239, 35, 60, 0.8);
+        opacity: 0;
+      }
+      .wipe {
+        position: absolute;
+        inset: 0;
+        z-index: 28;
+        background: #ffd60a;
+      }
+    </style>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const scenes = [
+        "#scene-hook",
+        "#scene-problem",
+        "#scene-app",
+        "#scene-manage",
+        "#scene-facts",
+        "#scene-audience",
+        "#scene-risk"
+      ];
+
+      scenes.forEach((selector, index) => {
+        const start = Number(document.querySelector(selector).dataset.start);
+        tl.set(selector, { autoAlpha: 1 }, start);
+        if (index > 0) {
+          tl.from(selector + " .scene-content > *", {
+            y: 42,
+            opacity: 0,
+            duration: 0.45,
+            stagger: 0.07,
+            ease: "power3.out"
+          }, start + 0.12);
+        } else {
+          tl.from("#scene-hook .scene-content > *", {
+            y: 54,
+            opacity: 0,
+            duration: 0.55,
+            stagger: 0.08,
+            ease: "power3.out"
+          }, 0.1);
+        }
+        const duration = Number(document.querySelector(selector).dataset.duration);
+        if (index < scenes.length - 1) {
+          tl.to(selector, { autoAlpha: 0, duration: 0.2, ease: "none" }, start + duration - 0.08);
+        }
+      });
+
+      tl.from(".tool-grid div", { scale: 0.94, opacity: 0, duration: 0.45, stagger: 0.08, ease: "back.out(1.6)" }, 9.2);
+      tl.from(".pain-row span", { y: 18, opacity: 0, duration: 0.32, stagger: 0.06, ease: "power2.out" }, 16.2);
+      tl.fromTo(".main-shot",
+        { rotation: -5, scale: 0.9, autoAlpha: 0 },
+        { rotation: -1.2, scale: 1, autoAlpha: 1, duration: 0.55, ease: "power3.out", immediateRender: false },
+        23.0
+      );
+      tl.from(".node", { scale: 0.82, opacity: 0, duration: 0.36, stagger: 0.08, ease: "back.out(1.7)" }, 38.2);
+      tl.from(".repo-card", { x: 80, opacity: 0, duration: 0.55, ease: "power3.out" }, 54.0);
+      tl.from(".compare-grid div", { y: 38, opacity: 0, duration: 0.42, stagger: 0.12, ease: "power3.out" }, 70.2);
+      tl.fromTo(".add-shot",
+        { y: 60, autoAlpha: 0, scale: 0.92 },
+        { y: 0, autoAlpha: 1, scale: 1, duration: 0.55, ease: "power3.out", immediateRender: false },
+        74.0
+      );
+      tl.from(".checklist div", { x: -42, opacity: 0, duration: 0.38, stagger: 0.11, ease: "power3.out" }, 84.0);
+
+      tl.to("#cursor", { left: 835, top: 570, duration: 5.0, ease: "power1.inOut" }, 22.5);
+      tl.to("#cursor", { left: 196, top: 505, duration: 4.5, ease: "power1.inOut" }, 35.5);
+      tl.to("#cursor", { left: 780, top: 925, duration: 5.0, ease: "power1.inOut" }, 53.0);
+      tl.to("#cursor", { left: 670, top: 1180, duration: 5.0, ease: "power1.inOut" }, 69.0);
+      tl.to(".cursor-ring", { opacity: 1, scale: 1.45, duration: 0.22, repeat: 6, yoyo: true, ease: "power2.out" }, 24.2);
+
+      ["#wipe-1", "#wipe-2", "#wipe-3", "#wipe-4", "#wipe-5", "#wipe-6"].forEach((selector) => {
+        const start = Number(document.querySelector(selector).dataset.start);
+        tl.fromTo(selector, { xPercent: -110 }, { xPercent: 110, duration: 0.55, ease: "power3.inOut" }, start);
+      });
+
+      document.querySelectorAll(".caption").forEach((caption) => {
+        const start = Number(caption.dataset.start);
+        const duration = Number(caption.dataset.duration);
+        tl.set(caption, { autoAlpha: 1 }, start);
+        tl.set(caption, { autoAlpha: 0 }, start + duration);
+      });
+
+      tl.to({}, { duration: 0.001 }, 91.463);
+      window.__timelines["cc-switch"] = tl;
+    </script>
+  </div>
+</template>
